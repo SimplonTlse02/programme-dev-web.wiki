@@ -22,6 +22,10 @@
 	* Sublime Text
 	* Vim
 * Premiers pas avec la ligne de commande
+	* [Interface système](https://fr.wikipedia.org/wiki/Interface_syst%C3%A8me)
+	* [:tv: Les lignes de commandes Unix](https://www.youtube.com/watch?v=Mzc7XS1LjrQ)
+	* [Codecademy](https://www.codecademy.com/learn/learn-the-command-line)
+	* [Les commandes de base de Linux](http://www.lmd.jussieu.fr/~flott/polytechnique/mec583_08/linux_vi_f77.pdf)
 
 
 ## Mardi
