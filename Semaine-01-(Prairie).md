@@ -58,7 +58,7 @@
 
 ## Vendredi
 * Introduction à la programmation avec [Scratch](https://scratch.mit.edu/)
-	* Projet Labyrinthe
+	* [Projet Labyrinthe](https://github.com/SimplonTlse02/prairie/blob/master/projet_labyrinthe.md)
 * Découverte de Js	
 	* [OpenClassRoom](https://openclassrooms.com/courses/apprenez-a-coder-avec-javascript)
 	* [MDN : Les bases de Javascript](https://developer.mozilla.org/fr/Apprendre/Commencer_avec_le_web/Les_bases_JavaScript)
