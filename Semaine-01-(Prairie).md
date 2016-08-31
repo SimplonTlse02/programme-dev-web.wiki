@@ -31,13 +31,6 @@
 	* [OpenClassRoom](https://openclassrooms.com/courses/apprenez-a-creer-votre-site-web-avec-html5-et-css3)
 	* [Codecademy](https://www.codecademy.com/learn/web)
 * Lancement du [projet CV](https://github.com/SimplonTlse02/prairie/blob/master/projet_cv.md)
-* L'internet de la toile, c'est quoi ?
-    + [:tv: How it works (5mn)](https://www.youtube.com/watch?v=7_LPdttKXPc)
-    + [:tv: How it works (2mn)](https://www.youtube.com/watch?v=qv0XCaUkfNk)
-    + [:tv: History of the internet (8mn)](https://www.youtube.com/watch?v=9hIQjrMHTv4)
-    + [:book: Historique détails :clock1: ](http://www.internetsociety.org/fr/internet/qu’est-ce-que-l’internet/histoire-de-l’internet/un-bref-historique-de-linternet)
-    + [Fonctionnement du web ](https://developer.mozilla.org/fr/Apprendre/Commencer_avec_le_web/Le_fonctionnement_du_Web)
-    + [What is the World Wide web : 4mn](https://www.youtube.com/watch?v=J8hzJxb0rpc)
 
 ## Mercredi
 * Prise en main de Git
@@ -62,6 +55,46 @@
 * Découverte de Js	
 	* [OpenClassRoom](https://openclassrooms.com/courses/apprenez-a-coder-avec-javascript)
 	* [MDN : Les bases de Javascript](https://developer.mozilla.org/fr/Apprendre/Commencer_avec_le_web/Les_bases_JavaScript)
+	* [Eloquent Javascript](http://fr.eloquentjavascript.net/)
+	* [Codecademy](https://www.codecademy.com/fr/learn/javascript)
+	* [Codecombat](https://codecombat.com/)
+* Editeurs en ligne
+	* [JsBin](https://jsbin.com/?html,output)
+	* [Codepen](http://codepen.io/pen/)
+	* [JsFiddle](https://jsfiddle.net/)
+
+### Exercices Js
+#### Calculatrice
+* Réaliser un calculatrice simple
+	* choisir une opération : + * / -
+	* choisir un 1er nombre
+	* choisir un 2eme nombre
+	* Afficher le résultat
+* Bonus
+	* améliorer l'UI/UX pour que cela ressemble à une vraie calculatrice
+
+#### Nombre mystère
+* Il faut deviner le nombre choisi par l'ordinateur
+	* choisir un nombre entre 0 et 9
+	* le programme dit si le nombre mystère est plus ou moins
+	* après 3 tentatives, la partie est perdue
+* Bonus
+	* pouvoir choisir les nombres min et max
+	* pouvoir choisir le nombre de tentatives
+
+#### Fizzbuzz
+* Le programme écrit tous les nombres entre 0 et 100
+    * pour chaque multiple de 5 il écrit "buzz"
+    * pour chaque multiple de 7 il écrit "fizz"
+    * pour chaque multiple de 5 et 7 il écrit "fizzbuzz"
+
 
 ## Exploration
 ### Pastille du numérique 
+* L'internet de la toile, c'est quoi ?
+    + [:tv: How it works (5mn)](https://www.youtube.com/watch?v=7_LPdttKXPc)
+    + [:tv: How it works (2mn)](https://www.youtube.com/watch?v=qv0XCaUkfNk)
+    + [:tv: History of the internet (8mn)](https://www.youtube.com/watch?v=9hIQjrMHTv4)
+    + [:book: Historique détails :clock1: ](http://www.internetsociety.org/fr/internet/qu’est-ce-que-l’internet/histoire-de-l’internet/un-bref-historique-de-linternet)
+    + [Fonctionnement du web ](https://developer.mozilla.org/fr/Apprendre/Commencer_avec_le_web/Le_fonctionnement_du_Web)
+    + [What is the World Wide web : 4mn](https://www.youtube.com/watch?v=J8hzJxb0rpc)
