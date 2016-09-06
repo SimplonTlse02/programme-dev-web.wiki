@@ -23,6 +23,7 @@
 		* [OpenClassRoom](https://openclassrooms.com/courses/reprenez-le-controle-a-l-aide-de-linux)
 	* Slack
 	* Sublime Text
+                * [Shortcut](http://docs.sublimetext.info/en/latest/reference/keyboard_shortcuts_win.html)
 	* Vim
 * Premiers pas avec la ligne de commande
 	* [Interface système](https://fr.wikipedia.org/wiki/Interface_syst%C3%A8me)
