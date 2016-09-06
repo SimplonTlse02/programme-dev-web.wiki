@@ -12,6 +12,9 @@
 * [:tv: Just Do It](https://www.youtube.com/watch?v=ZXsQAXx_ao0)
 * [:tv: Just Do It - Remix](https://www.youtube.com/watch?v=HF4hJ_2aNg8)
 
+
+***
+
 ## Lundi
 * Présentation générale
 * Configuration de son environnement de travail
@@ -26,7 +29,24 @@
 	* [:tv: Les lignes de commandes Unix](https://www.youtube.com/watch?v=Mzc7XS1LjrQ)
 	* [Codecademy](https://www.codecademy.com/learn/learn-the-command-line)
 	* [Les commandes de base de Linux](http://www.lmd.jussieu.fr/~flott/polytechnique/mec583_08/linux_vi_f77.pdf)
+	* pwd, whoami, cd, ls, ll, cp, mkdir, rm, touch, cat, exit, clear, reboot, ps -aux, grep, kill ...
 
+### Installer un programme
+#### Depuis un dépôt APT
+par exemple, vlc : 
+```
+sudo apt-get install vlc
+```
+[Documentation apt-get](https://doc.ubuntu-fr.org/apt-get)
+#### Depuis un paquet Debian .deb
+par exemple SublimeText
+```
+sudo dpkg -i ./Downloads/sublime-text_build-3114_amd64.deb
+```
+[Documentation dpkg](https://doc.ubuntu-fr.org/dpkg)
+
+
+***
 
 ## Mardi
 * Introduction à HTML 
@@ -44,6 +64,9 @@
 * Création de profil Github
 * Gérer son projet CV avec Git et Github
 
+
+***
+
 ## Jeudi
 * Découverte du CSS
 	+ [CSS : Les bases](https://developer.mozilla.org/fr/Apprendre/Commencer_avec_le_web/Les_bases_CSS)
@@ -52,6 +75,9 @@
 	+ [Getting started ](https://docs.webplatform.org/wiki/guides/getting_started_with_css)
 	+ [CSS tutorials](https://docs.webplatform.org/wiki/css/tutorials)
 	+ [Learn layout](http://learnlayout.com)
+
+
+***
 
 ## Vendredi
 * Introduction à la programmation avec [Scratch](https://scratch.mit.edu/)
