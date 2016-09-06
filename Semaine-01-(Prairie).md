@@ -45,6 +45,18 @@ sudo dpkg -i ./Downloads/sublime-text_build-3114_amd64.deb
 ```
 [Documentation dpkg](https://doc.ubuntu-fr.org/dpkg)
 
+### Sublime Text
+* Installer Package Controller
+* Installer emmet
+
+``` html
+! (puis tab)
+h1 (puis tab)
+ul>li*3 (puis tab)
+p.bleu (puis tab)
+```
+
+* Problème avec PythonV8 library ?
 
 ***
 
