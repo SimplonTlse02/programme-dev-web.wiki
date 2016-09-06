@@ -31,6 +31,18 @@
 	* [Les commandes de base de Linux](http://www.lmd.jussieu.fr/~flott/polytechnique/mec583_08/linux_vi_f77.pdf)
 	* pwd, whoami, cd, ls, ll, cp, mkdir, rm, touch, cat, exit, clear, reboot, ps -aux, grep, kill ...
 
+
+
+***
+
+## Mardi
+* Introduction à HTML 
+	* [Commencer avec le web](https://developer.mozilla.org/fr/docs/Apprendre/Commencer_avec_le_web)
+	* [Mozilla : Introduction au HTML](https://developer.mozilla.org/fr/docs/Web/Guide/HTML/Introduction )
+	* [OpenClassRoom](https://openclassrooms.com/courses/apprenez-a-creer-votre-site-web-avec-html5-et-css3)
+	* [Codecademy](https://www.codecademy.com/learn/web)
+* Lancement du [projet CV](https://github.com/SimplonTlse02/prairie/blob/master/projet_cv.md)
+
 ### Installer un programme
 #### Depuis un dépôt APT
 par exemple, vlc : 
@@ -58,15 +70,7 @@ p.bleu (puis tab)
 
 * Problème avec PythonV8 library ?
 
-***
-
-## Mardi
-* Introduction à HTML 
-	* [Commencer avec le web](https://developer.mozilla.org/fr/docs/Apprendre/Commencer_avec_le_web)
-	* [Mozilla : Introduction au HTML](https://developer.mozilla.org/fr/docs/Web/Guide/HTML/Introduction )
-	* [OpenClassRoom](https://openclassrooms.com/courses/apprenez-a-creer-votre-site-web-avec-html5-et-css3)
-	* [Codecademy](https://www.codecademy.com/learn/web)
-* Lancement du [projet CV](https://github.com/SimplonTlse02/prairie/blob/master/projet_cv.md)
+ ***
 
 ## Mercredi
 * Prise en main de Git
