@@ -15,3 +15,11 @@ Nous n'en avons jamais entendu parler. Voici des ressources pour Ã©clairer la rÃ
 - https://developer.mozilla.org/fr/docs/Web/HTML/Element/Img
 - et la spec officielle HTML https://www.w3.org/TR/html5/embedded-content-0.html#the-img-element
 
+
+# Git
+## Question
+> Why is Git always asking for my password? 
+
+https://help.github.com/articles/why-is-git-always-asking-for-my-password/
+
+
