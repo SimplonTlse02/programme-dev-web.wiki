@@ -82,6 +82,22 @@ p.bleu (puis tab)
 * Création de profil Github
 * Gérer son projet CV avec Git et Github
 
+### Prendre en main git
+```
+git init
+git status
+git add index.html
+git status
+git commit
+git remote add orgin https://git.monrepomagique.git
+git push origin master
+```
+
+### Générer une clé ssh
+```
+ssh-keygen
+```
+[Générer une clé ssh](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)
 
 ***
 
