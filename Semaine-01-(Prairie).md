@@ -23,7 +23,7 @@
 		* [OpenClassRoom](https://openclassrooms.com/courses/reprenez-le-controle-a-l-aide-de-linux)
 	* Slack
 	* Sublime Text
-                - [Shortcut](http://docs.sublimetext.info/en/latest/reference/keyboard_shortcuts_win.html)
+        * [Shortcut](http://docs.sublimetext.info/en/latest/reference/keyboard_shortcuts_win.html)
 	* Vim
 * Premiers pas avec la ligne de commande
 	* [Interface système](https://fr.wikipedia.org/wiki/Interface_syst%C3%A8me)
@@ -87,7 +87,7 @@ p.bleu (puis tab)
 
 
 ### Prendre en main git
-```
+``` bash
 # Créer et se déplacer dans un nouveau dossier
 mkdir projet_nemo
 cd projet_nemo
@@ -107,12 +107,18 @@ git commit
 # On va l'envoyer sur un repo Github.
 # Tout d'abord, créer un repo Github avec une description cohérente.
 # Puisqu'on veut relier le repo git de notre machine, avec le repo
-# sur Github, on va récupérer le lien it@github:monrepomagique/projet.git
+# sur Github, on va récupérer le lien git@github:monrepomagique/projet.git
 # On relie donc nos deux repo :
 git remote add orgin git@github:monrepomagique/projet.git
 # On envoie le code de notre machine vers le repo github.
 git push origin master
-
+# Dans le cas où il y à déjà un ou plusieur fichier dans votre repo
+# et que le push est impossible vu que votre répo n'est pas à jour
+# il faudrat donc récuppérer ce qu'il y a dans votre repo git hub
+git pull origin master
+# Une fois les fichiers récupérer il faudrat refaire un commit.
+# Le message de commit sera automatique.
+# Pour finir il faut push sur votre repo.
 ```
 
 ### Générer une clé ssh
