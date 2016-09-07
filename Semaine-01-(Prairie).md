@@ -81,8 +81,10 @@ p.bleu (puis tab)
 	* [Git Book](https://git-scm.com/book/fr/v2)
 	* [OpenClassRoom](https://openclassrooms.com/courses/gerer-son-code-avec-git-et-github)
 	* [Git Cheat Sheet](https://services.github.com/kit/downloads/github-git-cheat-sheet.pdf)
+	* [:tv: Git Getting Started](https://www.youtube.com/watch?v=xH27nr7iaZM&index=3&list=PLEIPSRdn5KEoLbRZJuS4bLlldQ4wiA5Nf)
 * Création de profil Github
 * Gérer son projet CV avec Git et Github
+
 
 ### Prendre en main git
 ```
