@@ -88,13 +88,31 @@ p.bleu (puis tab)
 
 ### Prendre en main git
 ```
+# Créer et se déplacer dans un nouveau dossier
+mkdir projet_nemo
+cd projet_nemo
+
+# Initialiser le projet avec Git
 git init
+# Vérifier le status
 git status
+# Ajouter le premier fichier (modifié avec Sublime Text par exemple)
 git add index.html
 git status
+# Le fichier est maintenant ajouté mais pas encore validé
+# Git commit pour sauvegarder dans le marbre ces changements
 git commit
-git remote add orgin https://git.monrepomagique.git
+
+# Sur votre machine locale, tout est prêt.
+# On va l'envoyer sur un repo Github.
+# Tout d'abord, créer un repo Github avec une description cohérente.
+# Puisqu'on veut relier le repo git de notre machine, avec le repo
+# sur Github, on va récupérer le lien it@github:monrepomagique/projet.git
+# On relie donc nos deux repo :
+git remote add orgin git@github:monrepomagique/projet.git
+# On envoie le code de notre machine vers le repo github.
 git push origin master
+
 ```
 
 ### Générer une clé ssh
