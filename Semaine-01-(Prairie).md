@@ -78,6 +78,7 @@ p.bleu (puis tab)
 	* [Try git](https://try.github.io/levels/1/challenges/1)
 	* [Git Book](https://git-scm.com/book/fr/v2)
 	* [OpenClassRoom](https://openclassrooms.com/courses/gerer-son-code-avec-git-et-github)
+	* [Git Cheat Sheet](https://services.github.com/kit/downloads/github-git-cheat-sheet.pdf)
 * Création de profil Github
 * Gérer son projet CV avec Git et Github
 
