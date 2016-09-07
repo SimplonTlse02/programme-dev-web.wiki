@@ -8,6 +8,9 @@
 * Apprendre à lire la documentation #RTFM
 * Etre en mesure de qualifier une source d'information
 
+## Introduction
+* [:tv Never Gonna Give You Up](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+
 ## Lundi
 * Restitution des projets CV
 	* [60 conseils](http://www.conseilsmarketing.com/techniques-de-ventes/60-conseils-pour-reussir-vos-presentation-orales)
