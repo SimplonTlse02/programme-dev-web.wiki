@@ -146,6 +146,7 @@ ssh-keygen
 
 ## Vendredi
 * Introduction à la programmation avec [Scratch](https://scratch.mit.edu/)
+	* [PacMan sur Scratch](https://scratch.mit.edu/projects/2345919/)
 	* [Projet Labyrinthe](https://github.com/SimplonTlse02/prairie/blob/master/projet_labyrinthe.md)
 * Découverte de Js	
 	* [OpenClassRoom](https://openclassrooms.com/courses/apprenez-a-coder-avec-javascript)
