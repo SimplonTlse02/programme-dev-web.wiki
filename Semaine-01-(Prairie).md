@@ -139,6 +139,10 @@ ssh-keygen
 	+ [Flexbox Defense](http://www.flexboxdefense.com/)
 	+ [CSS tutorials](https://docs.webplatform.org/wiki/css/tutorials)
 	+ [Learn layout](http://learnlayout.com)
+	+ [:tv: Tuto vidéo flexbox](https://www.grafikart.fr/tutoriels/html-css/flexbox-806)
+	+ [Guide to flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+	+ [Library : flexboxgrid](http://flexboxgrid.com/)
+	+ [Library : Gridlex](http://gridlex.devlint.fr/)
 * Projet [CSS101](https://github.com/SimplonTlse02/CSS101)
 
 
