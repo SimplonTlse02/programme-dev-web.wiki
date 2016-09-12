@@ -21,6 +21,11 @@
 ## Mardi
 * Défi [intégration par équipe](https://github.com/SimplonTlse02/prairie/blob/master/defi_restaurant.md)
 * Introduction au Kanban
+	* [Wikipédia](https://en.wikipedia.org/wiki/Kanban_(development))
+	* [Kanban board](https://en.wikipedia.org/wiki/Kanban_board)
+	* [What is kanban](http://kanbanblog.com/explained/)
+	* [Kanban](https://www.atlassian.com/agile/kanban)
+	* [What is kanban board](https://leankit.com/learn/kanban/kanban-board/)
 
 ## Mercredi
 * Défi [ToDoList](https://github.com/SimplonTlse02/prairie/blob/master/defi_todo_list.md)
