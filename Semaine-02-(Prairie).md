@@ -9,7 +9,7 @@
 * Etre en mesure de qualifier une source d'information
 
 ## Introduction
-* [:tv Never Gonna Give You Up](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+* [:tv: Never Gonna Give You Up](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
 ## Lundi
 * Restitution des projets CV
