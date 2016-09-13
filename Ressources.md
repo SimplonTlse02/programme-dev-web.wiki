@@ -62,6 +62,8 @@ Merci de conserver le format et de ranger correctement les liens. Les jeux éduc
 * [Learn layout](http://learnlayout.com)
 * [Maintainable CSS](http://maintainablecss.com/)
 
+* [Lol Colors](http://www.lolcolors.com/)
+
 ### Flexbox
 * [Flexbox Patterns](http://www.flexboxpatterns.com/)
 * [Flexbox Froggy](http://flexboxfroggy.com/)
