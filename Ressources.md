@@ -7,7 +7,7 @@ Merci de conserver le format et de ranger correctement les liens. Les jeux éduc
 [Web](#web) - [Linux](#linux) - [CLI](#cli) - [Git](#git) - [Html](#html) - [Css](#css) - [Php](#php) - [SQL](#sql)-  [Laravel](#laravel) - [NodeJs](#nodejs) - [React](#react) 
 
 ## Others
-[Mailing](#mailing) - [MVC](#mvc) - [Api](#api) - [Performances](#performances) - [Méthodologie](#methodologie) - [Misc & WTF](#misc--wtf) - [Password Management](#password-management)
+[Mailing](#mailing) - [MVC](#mvc) - [Api](#api) - [Performances](#performances) - [Méthodologie](#méthodologie) - [Misc & WTF](#misc--wtf) - [Password Management](#password-management)
 
 
 # Web
