@@ -17,6 +17,7 @@
 * Défi [intégration web](https://github.com/SimplonTlse02/prairie/blob/master/defi_integration.md)
 * Introduction au Pair-Programming
 
+***
 
 ## Mardi
 * Défi [intégration par équipe](https://github.com/SimplonTlse02/prairie/blob/master/defi_restaurant.md)
@@ -27,16 +28,24 @@
 	* [Kanban](https://www.atlassian.com/agile/kanban)
 	* [What is kanban board](https://leankit.com/learn/kanban/kanban-board/)
 
+***
+
 ## Mercredi
 * Défi [ToDoList](https://github.com/SimplonTlse02/prairie/blob/master/defi_todo_list.md)
 * Découverte de la méthode Pomodoro
 
+***
+
 ## Jeudi
 * Défi de [recherche d'information](https://github.com/SimplonTlse02/prairie/blob/master/defi_recherche_web.md)
+
+***
 
 ## Vendredi
 * Suite des projets
 * Revue de code
+
+***
 
 ## Exploration
 ### Pastille du numérique 
