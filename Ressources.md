@@ -3,8 +3,12 @@ Voici un annuaire des liens trop cools à s'échanger. Les liens sont classés p
 Merci de conserver le format et de ranger correctement les liens. Les jeux éducatifs vont dans la page Ludothèque.
 
 # Sommaire
+## Basics
+[Web](#web) - [Linux](#linux) - [CLI](#cli) - [Git](#git) - [Html](#html) - [Css](#css) - [Php](#php) - [SQL](#sql)-  [Laravel](#laravel) - [NodeJs](#nodejs) - [React](#react) 
 
-[Web](#web) - [Linux](#linux) - [CLI](#cli) - [Git](#git) - [Html](#html) - [Css](#css) - [Php](#php) - [SQL](#sql)-  [Laravel](#laravel) - [NodeJs](#nodejs) - [React](#react) - [MVC](#mvc) - [Api](#api) - [Performances](#performances) - [Misc & WTF](#misc--wtf) - [Password Management](#password-management)
+## Others
+[Mailing](#mailing) - [MVC](#mvc) - [Api](#api) - [Performances](#performances) - [Méthodologie](#methodologie) - [Misc & WTF](#misc--wtf) - [Password Management](#password-management)
+
 
 # Web
 * [Commencer avec le web](https://developer.mozilla.org/fr/docs/Apprendre/Commencer_avec_le_web)
@@ -106,6 +110,10 @@ Merci de conserver le format et de ranger correctement les liens. Les jeux éduc
 * [Weather App with Plotly](http://academy.plot.ly/react/1-introduction/)
 
 
+***
+
+***
+
 # Mailing
 * [Good email copy](http://www.goodemailcopy.com/) Des exemples de mail bien conçus
 
@@ -127,7 +135,7 @@ Merci de conserver le format et de ranger correctement les liens. Les jeux éduc
 
 
 # Méthodologie
-* [Wikipédia](https://en.wikipedia.org/wiki/Kanban_(development))
+* [W : Kanban development](https://en.wikipedia.org/wiki/Kanban_(development))
 * [Kanban board](https://en.wikipedia.org/wiki/Kanban_board)
 * [What is kanban](http://kanbanblog.com/explained/)
 * [Kanban](https://www.atlassian.com/agile/kanban)
