@@ -4,11 +4,11 @@ Merci de conserver le format et de ranger correctement les liens. Les jeux éduc
 
 # Sommaire
 
-[Web](#web) - [Linux](#linux) - [CLI](#cli) - [Git](#git) - [Html](#html) - [Css](#css) - [Php](#php) - [SQL](#sql)-  [Laravel](#laravel) - [NodeJs](#nodejs) - [React](#react) - [MVC](#mvc) - [Api](#api) - [Performances](#performances) [Misc & WTF](#Misc--WTF)
+[Web](#web) - [Linux](#linux) - [CLI](#cli) - [Git](#git) - [Html](#html) - [Css](#css) - [Php](#php) - [SQL](#sql)-  [Laravel](#laravel) - [NodeJs](#nodejs) - [React](#react) - [MVC](#mvc) - [Api](#api) - [Performances](#performances) - [Misc & WTF](#misc--wtf) - [Password Management](#password-management)
 
 # Web
 * [Commencer avec le web](https://developer.mozilla.org/fr/docs/Apprendre/Commencer_avec_le_web)
-*  [:tv: How it works (5mn)](https://www.youtube.com/watch?v=7_LPdttKXPc)
+* [:tv: How it works (5mn)](https://www.youtube.com/watch?v=7_LPdttKXPc)
 * [:tv: How it works (2mn)](https://www.youtube.com/watch?v=qv0XCaUkfNk)
 * [:tv: History of the internet (8mn)](https://www.youtube.com/watch?v=9hIQjrMHTv4)
 * [:book: Historique détails :clock1: ](http://www.internetsociety.org/fr/internet/qu’est-ce-que-l’internet/histoire-de-l’internet/un-bref-historique-de-linternet)
@@ -17,13 +17,12 @@ Merci de conserver le format et de ranger correctement les liens. Les jeux éduc
 
 
 # Linux
-* https://openclassrooms.com/courses/reprenez-le-controle-a-l-aide-de-linux
-* [:tv: Inside your computer(4mn)](https://www.youtube.com/watch?v=AkFi90lZmXA)
 * [Linux sur OpenClassRoom](https://openclassrooms.com/courses/reprenez-le-controle-a-l-aide-de-linux)
-* [Shortcut Sublime Text](http://docs.sublimetext.info/en/latest/reference/keyboard_shortcuts_win.html)
+* [:tv: Inside your computer(4mn)](https://www.youtube.com/watch?v=AkFi90lZmXA)
 * [Debugging Tools](http://jvns.ca/blog/2016/09/07/new-zine-linux-debugging-tools-youll-love/)
 * [Documentation apt-get](https://doc.ubuntu-fr.org/apt-get)
 * [Documentation dpkg](https://doc.ubuntu-fr.org/dpkg)
+* [Shortcut Sublime Text](http://docs.sublimetext.info/en/latest/reference/keyboard_shortcuts_win.html)
 
 
 # CLI
@@ -72,7 +71,7 @@ Merci de conserver le format et de ranger correctement les liens. Les jeux éduc
 
 # Javascript
 * [OC : Apprendez à coder avec Js](https://openclassrooms.com/courses/apprenez-a-coder-avec-javascript)
-* [OC : Dynamisez vos sites avec Js] https://openclassrooms.com/courses/dynamisez-vos-sites-web-avec-javascript
+* [OC : Dynamisez vos sites avec Js](https://openclassrooms.com/courses/dynamisez-vos-sites-web-avec-javascript)
 * [MDN : Les bases de Javascript](https://developer.mozilla.org/fr/Apprendre/Commencer_avec_le_web/Les_bases_JavaScript)
 * [MDN : Javascript Guite](https://developer.mozilla.org/fr/docs/Web/JavaScript/Guide)
 * [Eloquent Javascript](http://fr.eloquentjavascript.net/)
@@ -106,22 +105,33 @@ Merci de conserver le format et de ranger correctement les liens. Les jeux éduc
 * https://egghead.io/series/react-fundamentals
 * [Weather App with Plotly](http://academy.plot.ly/react/1-introduction/)
 
+
 # Mailing
 * [Good email copy](http://www.goodemailcopy.com/) Des exemples de mail bien conçus
+
 
 # MVC
 * https://fr.wikipedia.org/wiki/Mod%C3%A8le-vue-contr%C3%B4leur
 * https://openclassrooms.com/courses/concevez-votre-site-web-avec-php-et-mysql/organiser-son-code-selon-l-architecture-mvc
 
+
 # Api
-* https://fr.wikipedia.org/wiki/Interface_de_programmation
-* https://fr.wikipedia.org/wiki/Representational_State_Transfer
-* https://www.youtube.com/watch?v=QpAhXa12xvU
+* [W : Interface de programmation](https://fr.wikipedia.org/wiki/Interface_de_programmation)
+* [W : RestFul](https://fr.wikipedia.org/wiki/Representational_State_Transfer)
+* [:tv: RestFul API Design by Apigee](https://www.youtube.com/watch?v=QpAhXa12xvU)
 * [Insomnia framework](https://insomnia.rest)
 
 
 # Performances
 * [Page Speed](https://varvy.com/pagespeed/)
+
+
+# Méthodologie
+* [Wikipédia](https://en.wikipedia.org/wiki/Kanban_(development))
+* [Kanban board](https://en.wikipedia.org/wiki/Kanban_board)
+* [What is kanban](http://kanbanblog.com/explained/)
+* [Kanban](https://www.atlassian.com/agile/kanban)
+* [What is kanban board](https://leankit.com/learn/kanban/kanban-board/)
 
 
 # Misc & WTF
@@ -130,3 +140,11 @@ Merci de conserver le format et de ranger correctement les liens. Les jeux éduc
 * [Learn to hack, learn to protect ypourself](https://www.hacksplaining.com/exercises)
 * [In case of fire](https://github.com/louim/in-case-of-fire)
 
+
+# Password management
+* [Gestionnaire de mots de passe](https://fr.wikipedia.org/wiki/Gestionnaire_de_mots_de_passe)
+* [Comparatif Clubic](http://www.clubic.com/antivirus-securite-informatique/article-806480-1-mots-meilleurs-logiciel-gestion.html)
+* [KeePassX](https://www.keepassx.org/)
+* [Dashlane](https://www.dashlane.com/fr/passwordmanager)
+* [LastPass](https://lastpass.com/)
+* [1Password](https://1password.com/)
