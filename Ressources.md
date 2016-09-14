@@ -7,7 +7,7 @@ Merci de conserver le format et de ranger correctement les liens. Les jeux éduc
 [Web](#web) - [Linux](#linux) - [CLI](#cli) - [Git](#git) - [Html](#html) - [Css](#css) - [Php](#php) - [SQL](#sql)-  [Laravel](#laravel) - [NodeJs](#nodejs) - [React](#react) 
 
 ## Others
-[Mailing](#mailing) - [MVC](#mvc) - [Api](#api) - [Performances](#performances) - [Méthodologie](#méthodologie) - [Misc & WTF](#misc--wtf) - [Password Management](#password-management)
+[Placeholder & Lorem](#placeholder-lorem) - [Mailing](#mailing) - [MVC](#mvc) - [Api](#api) - [Performances](#performances) - [Méthodologie](#méthodologie) - [Misc & WTF](#misc--wtf) - [Password Management](#password-management)
 
 
 # Web
@@ -115,6 +115,13 @@ Merci de conserver le format et de ranger correctement les liens. Les jeux éduc
 ***
 
 ***
+
+# Placeholder Lorem
+* [Placehold](https://placehold.it/)
+* [Unsplash.it](https://unsplash.it/)
+* [Lorem Ipsum](http://lipsum.com/)
+* [Samuel L.Ipsum](http://slipsum.com/)
+* [Cheese Ipsum](http://www.cheeseipsum.co.uk/)
 
 # Mailing
 * [Good email copy](http://www.goodemailcopy.com/) Des exemples de mail bien conçus
