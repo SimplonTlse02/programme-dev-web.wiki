@@ -7,7 +7,7 @@ Merci de conserver le format et de ranger correctement les liens. Les jeux éduc
 [Web](#web) - [Linux](#linux) - [CLI](#cli) - [Git](#git) - [Html](#html) - [Css](#css) - [Php](#php) - [SQL](#sql)-  [Laravel](#laravel) - [NodeJs](#nodejs) - [React](#react) 
 
 ## Others
-[Placeholder & Lorem](#placeholder-lorem) - [Mailing](#mailing) - [MVC](#mvc) - [Api](#api) - [Performances](#performances) - [Méthodologie](#méthodologie) - [Misc & WTF](#misc--wtf) - [Password Management](#password-management)
+[Placeholder & Lorem](#placeholder-lorem) - [Markdown](#markdown) - [Mailing](#mailing) - [MVC](#mvc) - [Api](#api) - [Performances](#performances) - [Méthodologie](#méthodologie) - [Misc & WTF](#misc--wtf) - [Password Management](#password-management)
 
 
 # Web
@@ -123,6 +123,10 @@ Merci de conserver le format et de ranger correctement les liens. Les jeux éduc
 * [Samuel L.Ipsum](http://slipsum.com/)
 * [Cheese Ipsum](http://www.cheeseipsum.co.uk/)
 
+# Markdown 
+* [Cheatsheet - Github](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+* [Cheatsheet](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
+* [Cheatsheet - Assemble.io](http://assemble.io/docs/Cheatsheet-Markdown.html)
 # Mailing
 * [Good email copy](http://www.goodemailcopy.com/) Des exemples de mail bien conçus
 
