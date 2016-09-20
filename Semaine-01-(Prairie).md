@@ -42,6 +42,8 @@
 	* [Mozilla : Introduction au HTML](https://developer.mozilla.org/fr/docs/Web/Guide/HTML/Introduction )
 	* [OpenClassRoom](https://openclassrooms.com/courses/apprenez-a-creer-votre-site-web-avec-html5-et-css3)
 	* [Codecademy](https://www.codecademy.com/learn/web)
+        * [Structure Html](https://fr.wikipedia.org/wiki/Hypertext_Markup_Language#Structure_des_documents_HTML)
+
 * Lancement du [projet CV](https://github.com/SimplonTlse02/prairie/blob/master/projet_cv.md)
 
 ### Installer un programme
