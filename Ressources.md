@@ -50,6 +50,7 @@ Merci de conserver le format et de ranger correctement les liens. Les jeux éduc
 * [Mozilla : Introduction au HTML](https://developer.mozilla.org/fr/docs/Web/Guide/HTML/Introduction )
 * [OpenClassRoom](https://openclassrooms.com/courses/apprenez-a-creer-votre-site-web-avec-html5-et-css3)
 * [Codecademy](https://www.codecademy.com/learn/web)
+* [Structure des documents](https://fr.wikipedia.org/wiki/Hypertext_Markup_Language#Structure_des_documents_HTML)
 
 
 # Css
