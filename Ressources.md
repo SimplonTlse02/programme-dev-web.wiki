@@ -4,7 +4,7 @@ Merci de conserver le format et de ranger correctement les liens. Les jeux éduc
 
 # Sommaire
 ## Basics
-[Web](#web) - [Linux](#linux) - [CLI](#cli) - [Git](#git) - [Html](#html) - [Css](#css) - [Php](#php) - [SQL](#sql)-  [Laravel](#laravel) - [Word Press](#word-press) - [NodeJs](#nodejs) - [React](#react) 
+[Web](#web) - [Linux](#linux) - [CLI](#cli) - [Git](#git) - [Html](#html) - [Css](#css) - [Php](#php) - [SQL](#sql)-  [Laravel](#laravel) - [Word Press](#word-press) - [NodeJs](#nodejs) - [NPM](#npm) - [React](#react) - [Server](#server) 
 
 ## Others
 [Placeholder & Lorem](#placeholder-lorem) - [Markdown](#markdown) - [Mailing](#mailing) - [MVC](#mvc) - [Api](#api) - [Performances](#performances) - [Méthodologie](#méthodologie) - [Misc & WTF](#misc--wtf) - [Password Management](#password-management)
@@ -74,6 +74,10 @@ Merci de conserver le format et de ranger correctement les liens. Les jeux éduc
 * [Library : flexboxgrid](http://flexboxgrid.com/)
 * [Library : Gridlex](http://gridlex.devlint.fr/)
 
+### Framework CSS
+* [SemanticUI](http://semantic-ui.com/)
+* [Zurb Foundation](http://foundation.zurb.com/)
+* [Twitter Bootstarp](http://getbootstrap.com/)
 
 
 # Javascript
@@ -109,12 +113,18 @@ Merci de conserver le format et de ranger correctement les liens. Les jeux éduc
 # NodeJs
 * [Learn NodeJs - beginner course](https://hyperdev.com/help/learn-node-js-free-beginner-course/)
 
+# NPM
+* [NPM](https://www.npmjs.com/)
+* [Browser-Sync](https://www.browsersync.io/)
+* [Ungit](https://github.com/FredrikNoren/ungit)
 
 # React
 * http://www.reactjsprogram.com/#courses
 * https://egghead.io/series/react-fundamentals
 * [Weather App with Plotly](http://academy.plot.ly/react/1-introduction/)
 
+# Server
+* [Caddy server](https://caddyserver.com/)
 
 ***
 
