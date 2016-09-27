@@ -4,7 +4,7 @@ Merci de conserver le format et de ranger correctement les liens. Les jeux éduc
 
 # Sommaire
 ## Basics
-[Web](#web) - [Linux](#linux) - [CLI](#cli) - [Git](#git) - [Html](#html) - [Css](#css) - [Php](#php) - [SQL](#sql)-  [Laravel](#laravel) - [NodeJs](#nodejs) - [React](#react) 
+[Web](#web) - [Linux](#linux) - [CLI](#cli) - [Git](#git) - [Html](#html) - [Css](#css) - [Php](#php) - [SQL](#sql)-  [Laravel](#laravel) - [Word Press](#word-press) - [NodeJs](#nodejs) - [React](#react) 
 
 ## Others
 [Placeholder & Lorem](#placeholder-lorem) - [Markdown](#markdown) - [Mailing](#mailing) - [MVC](#mvc) - [Api](#api) - [Performances](#performances) - [Méthodologie](#méthodologie) - [Misc & WTF](#misc--wtf) - [Password Management](#password-management)
@@ -102,6 +102,9 @@ Merci de conserver le format et de ranger correctement les liens. Les jeux éduc
 
 # Laravel
 
+# Word Press
+* [OC: Propulsez votre site avec WordPress](https://openclassrooms.com/courses/propulsez-votre-site-avec-wordpress
+)
 
 # NodeJs
 * [Learn NodeJs - beginner course](https://hyperdev.com/help/learn-node-js-free-beginner-course/)
