@@ -66,3 +66,23 @@ On fait tourner les frameworks.
 | Table 4       | Semantic UI   |
 | Table 5       | Bootstrap     |
 | Table 6       | Foundation    |
+
+## Jeudi
+
+**Innovation Day**
+
+### Instruction
+
+Creér son CV avec le framework CSS SemanticUI.
+
+Et le mettre sur github sur le repo CV crée à la prairie sur une branche qui s'appelle 'semantic'.
+
+Installation de [Ungit](https://github.com/FredrikNoren/ungit).
+
+## Vendredi
+
+**Innovation Day**
+
+- Connected Run [Annulé]
+- Bénévola [Annulé]
+- Suite du projet
