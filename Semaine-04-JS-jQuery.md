@@ -15,10 +15,22 @@
 ***
 
 ## Lundi
-* Le Javascript en détails
+* Récap basics JS
+    + var
+    + les types de base (string, number, boolean)
+    + null, undefined
+    + tableau
+    + objets
+    + function & return
+* structures de controle (the good parts) :
+    + expressions logiques (égalité, comparaison, différence)
+    + if else
+    + for
+* misc :
+    + debugger
 * Exercices
 	* FizzBuzz
-	* [Calculatrice avec NodeJs](https://github.com/SimplonTlse02/Exercices-Js/tree/master/calculatrice)
+	* [cli-calculator](https://github.com/SimplonTlse02/Exercices-Js/tree/master/calculatrice)
 
 
 ***
@@ -99,9 +111,15 @@ pareil(2,"2"); // le type est différent
 ***
 
 ## Jeudi
-* Les callbacks
+* jquery, pourquoi ?
+* event loop 101
+    + listener
+* this
+* callback
+* Les data attributes
 * Exercice Boutons et Pandas
 * Exercice [jq-switcher](https://github.com/SimplonTlse02/jq-switcher)
+* Exercice [Nombre mystère](https://github.com/SimplonTlse02/Exercices-Js/tree/master/nombreMystere)
 
 ***
 
