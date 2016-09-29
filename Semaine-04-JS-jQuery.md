@@ -18,14 +18,14 @@
 * Le Javascript en détails
 * Exercices
 	* FizzBuzz
-	* Calculatrice avec NodeJs
+	* [Calculatrice avec NodeJs](https://github.com/SimplonTlse02/Exercices-Js/tree/master/calculatrice)
 
 
 ***
 
 ## Mardi
 * Suite des exercices
-* Découverter de jQuery
+* Découverte de jQuery
 * Exercice
 	* Calculatrice avancée
 * Remarques
@@ -94,14 +94,14 @@ pareil(2,"2"); // le type est différent
 
 ```
 
-* Exercice Calculatrice Html+Js
+* Exercice [Calculatrice Html+Js](https://github.com/SimplonTlse02/Exercices-Js/tree/master/calculatrice/projetHtml)
 
 ***
 
 ## Jeudi
 * Les callbacks
 * Exercice Boutons et Pandas
-* 
+* Exercice [jq-switcher](https://github.com/SimplonTlse02/jq-switcher)
 
 ***
 
