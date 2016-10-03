@@ -24,8 +24,45 @@ var x = "hello";
 function l(){
 	console.log(x);
 }
+l();
 
 # Puis exécuter avec node : node scope.js
+# Affiche hello
+
+``` 
+
+``` javascript
+# scope.js
+var x = "hello";
+
+function l(){
+	x = "bye";
+	console.log(x);
+}
+
+l();
+
+# Puis exécuter avec node : node scope.js
+# Affiche : bye
+
+``` 
+
+``` javascript
+# scope.js
+var x = "hello";
+
+function l(){
+	x = "bye";
+}
+
+console.log(x);
+l();
+console.log(x);
+
+# Puis exécuter avec node : node scope.js
+# Affiche : 
+# $ hello
+# $ bye
 ``` 
 *
 
