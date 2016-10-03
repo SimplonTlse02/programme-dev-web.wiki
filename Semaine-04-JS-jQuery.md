@@ -116,17 +116,25 @@ pareil(2,"2"); // le type est différent
     + listener
 * this
 * callback
+    * [introduction](https://github.com/SimplonTlse02/Exercices-Js/blob/master/callbacks/callback.html)
 * Les data attributes
 * Exercice Boutons et Pandas
-* Exercice [jq-switcher](https://github.com/SimplonTlse02/jq-switcher)
+    * Cliquer sur un bouton et afficher le type et la tendance correspondants
+    * [Github](https://github.com/SimplonTlse02/Exercices-Js/blob/master/callbacks/panda.html)
+* Exercice Animals switcher
+    * [jq-switcher](https://github.com/SimplonTlse02/jq-switcher
+* Exercice Form Capture
+    * [jq-greetings](https://github.com/SimplonTlse02/jq-greetings)
 * Exercice [Nombre mystère](https://github.com/SimplonTlse02/Exercices-Js/tree/master/nombreMystere)
 
 ***
 
 ## Vendredi
-* 
-* 
-* 
+* Exercice 4/4 Clicker
+    * [4/4 Clicker](https://github.com/SimplonTlse02/jq-quatrequartclicker)
+* Exercice Color Pairing
+    * [Color Pairing](https://github.com/SimplonTlse02/jq-color-pairing)
+
 
 ***
 
