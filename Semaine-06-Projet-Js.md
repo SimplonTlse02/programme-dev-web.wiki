@@ -11,6 +11,7 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 
 ## Lundi
 *  Linting
+	+ Installation de [JsHint](https://github.com/jshint/jshint)
 * object organisation de code
 * Projet en binome : [ToDo list](https://github.com/SimplonTlse02/todo-list) 
 
