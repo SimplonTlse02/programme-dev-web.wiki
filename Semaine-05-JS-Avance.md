@@ -99,3 +99,4 @@ console.log(x);
 
 ## Exploration
 Des liens ou des sujets à explorer
+* [Strict Mode en Js](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode)
