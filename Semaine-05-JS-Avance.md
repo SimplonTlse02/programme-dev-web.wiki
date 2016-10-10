@@ -3,8 +3,6 @@
 ## Objectifs
 * Comprendre la portée des variables et des fonctions
 * Apprendre à manipuler 'this'
-* 
-* 
 
 ## Introduction
 Une petite vidéo / chanson pour se mettre en jambe ?
@@ -70,30 +68,28 @@ console.log(x);
 ***
 
 ## Mardi
-* 
-* 
-* 
+* Jeu du Puissance 4 En js
+	- mode 2 joueurs
+* Jeu des fourmis
 
 ***
 
 ## Mercredi
-* 
-* 
-* 
+* Continuer les excerices Js 
+* Révisions Js
+	+ [Part 1](https://www.livecoding.tv/simplon_toulouse/videos/QqxEa-simplon-toulouse-revision-js-2016-10-05)
+	+ [Part 2](https://www.livecoding.tv/simplon_toulouse/videos/yYOGM-simplon-toulouse-revision-js-2016-10-05-2)
 
 ***
 
 ## Jeudi
-* 
-* 
-* 
+* Continuer les excerices Js 
+* Lancement de l'organisation du Meetup #S02E01
 
 ***
 
 ## Vendredi
-* 
-* 
-* 
+* Continuer les excerices Js 
 
 ***
 
