@@ -19,8 +19,9 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 
 ## Mardi
 * this/bind/apply
-* 
-* 
+* [Jquery et les évènements](https://openclassrooms.com/courses/un-site-web-dynamique-avec-jquery/jquery-et-les-evenements)
+	* [Délégation d'évènements](https://openclassrooms.com/courses/un-site-web-dynamique-avec-jquery/jquery-et-les-evenements#/id/r-1571909) 
+* [Moody](https://github.com/SimplonTlse02/moody)
 
 ***
 

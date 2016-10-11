@@ -6,6 +6,7 @@ Welcome to the programme-dev-web wiki!
 * [Semaine 03](https://github.com/SimplonTlse02/programme-dev-web/wiki/Semaine-03-Frameworks-CSS)
 * [Semaine 04](https://github.com/SimplonTlse02/programme-dev-web/wiki/Semaine-04-JS-jQuery)
 * [Semaine 05](https://github.com/SimplonTlse02/programme-dev-web/wiki/Semaine-05-JS-avance)
+* [Semaine 06](https://github.com/SimplonTlse02/programme-dev-web/wiki/Semaine-06-Projet-Js)
 
 *** 
 
