@@ -26,7 +26,8 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 ***
 
 ## Mercredi
-* 
+* Bonus 
+	* [Jeu de la vie](https://fr.wikipedia.org/wiki/Jeu_de_la_vie)
 * 
 * 
 
