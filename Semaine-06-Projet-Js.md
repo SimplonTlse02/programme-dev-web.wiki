@@ -18,7 +18,6 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 ***
 
 ## Mardi
-* this/bind/apply
 * [Jquery et les évènements](https://openclassrooms.com/courses/un-site-web-dynamique-avec-jquery/jquery-et-les-evenements)
 	* [Délégation d'évènements](https://openclassrooms.com/courses/un-site-web-dynamique-avec-jquery/jquery-et-les-evenements#/id/r-1571909) 
 * [Moody](https://github.com/SimplonTlse02/moody)
@@ -28,8 +27,10 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 ## Mercredi
 * Bonus 
 	* [Jeu de la vie](https://fr.wikipedia.org/wiki/Jeu_de_la_vie)
-* 
-* 
+* [this](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this)
+* [bind](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/bind)
+* [apply](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/apply)
+* [Strict Mode](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Strict_mode)
 
 ***
 
