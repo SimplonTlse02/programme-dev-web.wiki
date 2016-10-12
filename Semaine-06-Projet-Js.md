@@ -45,10 +45,7 @@ f(); // Résultat ?
 ```
 * Bonus 
 	* [Jeu de la vie](https://fr.wikipedia.org/wiki/Jeu_de_la_vie)
-* [this](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this)
-* [bind](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/bind)
-* [apply](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/apply)
-* [Strict Mode](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Strict_mode)
+
 * Mâtinée
 	* 09h00 - 10h30 : Implémentation des dernières features
 	* 10h30 - 11h00 : Test et correctifs (si le temps, dernière couche de peinture CSS)
