@@ -77,13 +77,13 @@ f(); // Résultat ?
 	- mais entretient l'individualisaation et la réussite personnelle. 
 	- Tout le contraire de la vie professionnelle (à laquelle l'éducation nationale est censée préparer...).
 
+```
 + Pour en savoir plus :
 	- [Communication Non Violente (CNV)](http://apprendreaeduquer.fr/972/)
 	- [Girafe ou chacal ?](http://www.mieux-apprendre.com/outils/autres-outils/article/chacal-ou-girafe)
 	- [Le langage de la girafe](http://www.krauthammer.com/chfr/articles/entrainez-vous-a-parler-le-langage-de-la-girafe-la-communication-non-violente-cnv)
 	- [Wiki CNV](https://fr.wikipedia.org/wiki/Communication_non-violente)
 
-```
 * Bonus 
 	* [Jeu de la vie](https://fr.wikipedia.org/wiki/Jeu_de_la_vie)
 
