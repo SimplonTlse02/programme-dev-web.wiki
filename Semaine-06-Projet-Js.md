@@ -62,6 +62,7 @@ f(); // Résultat ?
 
 ## Vendredi
 - [setTimeout](https://developer.mozilla.org/fr/docs/Web/API/WindowTimers/setTimeout) & [setInterval](https://developer.mozilla.org/fr/docs/Web/API/WindowTimers/setInterval)
+- Projet Chrono
 
 ***
 
