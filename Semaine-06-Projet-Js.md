@@ -48,6 +48,42 @@ f(); // Résultat ?
 	* 10h30 - 11h00 : Test et correctifs (si le temps, dernière couche de peinture CSS)
 	* 11h00 - 12h00 : Mise en production Github Pages (puis clean)
 	* 12h00 - 12h30 : Debriefing puis préparation de la session de révision
+* Debriefing
+```
++ Travailler en équipe, c'est une vraie compétence : 
+	- savoir écouter, prendre sur soi, 
+	- reconnaître ses erreurs,
+	- gérer les désaccords et les conflits
+	- on ne choisit pas ses collègues
+
++ Les méthodes de travail sont là pour trouver un point d'entente
+	- méthode impartiale, pas basée sur les "intuitions" de l'un et de l'autre
+	- sur lesquelles on peut se replier quand on est perdu : des repères
+	- avec de bonnes méthodes et une bonne organisation, on peut travailler avec n'importe qui
+		* ne pas rejeter la faute sur les autres
+		* remettre en question sa propre organisation : si une erreur a été commise,c'est qu'elle a eu l'opportunité de se produire. La méthode n'a pas limité suffisamment le périmètre.
+		* Ex : le dév junior qui casse la prod
+
++ Une communication claire et régulière mitige ces effets :
+	- on sait on où va
+	- on sait qui fait quoi 
+	- on connaît les responsabilités et le périmètre de chacun
+
++ Dans un travail d'équipe, à la fin, il n'y a pas de réussite personnelle :
+	- on gagne tous ou on perd tous
+	- le "mais c'est la faute de ..." n'a aucune valeur, le client s'en moque
+
++ Le système éducatif n'apprend pas la collaboration, 
+	- mais entretient l'individualisaation et la réussite personnelle. 
+	- Tout le contraire de la vie professionnelle (à laquelle l'éducation nationale est censée préparer...).
+
++ Pour en savoir plus :
+	- [Communication Non Violente (CNV)](http://apprendreaeduquer.fr/972/)
+	- [Girafe ou chacal ?](http://www.mieux-apprendre.com/outils/autres-outils/article/chacal-ou-girafe)
+	- [Le langage de la girafe](http://www.krauthammer.com/chfr/articles/entrainez-vous-a-parler-le-langage-de-la-girafe-la-communication-non-violente-cnv)
+	- [Wiki CNV](https://fr.wikipedia.org/wiki/Communication_non-violente)
+
+```
 * Bonus 
 	* [Jeu de la vie](https://fr.wikipedia.org/wiki/Jeu_de_la_vie)
 
