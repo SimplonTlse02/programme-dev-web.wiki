@@ -55,3 +55,8 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 
 ## Exploration
 Des liens ou des sujets à explorer
+* ECMAScript
+	* [ES5 - ES6 - ES2016](https://benmccormick.org/2015/09/14/es5-es6-es2016-es-next-whats-going-on-with-javascript-versioning/)
+	* [Wiki ECMAScript](https://en.wikipedia.org/wiki/ECMAScript)
+	* [Top 10 Features ES6](http://webapplog.com/es6/)
+	* [Learn ES2015](https://babeljs.io/docs/learn-es2015/)
