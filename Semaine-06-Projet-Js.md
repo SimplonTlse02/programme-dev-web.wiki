@@ -49,7 +49,7 @@ f(); // Résultat ?
 	* 11h00 - 12h00 : Mise en production Github Pages (puis clean)
 	* 12h00 - 12h30 : Debriefing puis préparation de la session de révision
 * Debriefing
-```
+---
 + Travailler en équipe, c'est une vraie compétence : 
 	- savoir écouter, prendre sur soi, 
 	- reconnaître ses erreurs,
@@ -77,7 +77,7 @@ f(); // Résultat ?
 	- mais entretient l'individualisaation et la réussite personnelle. 
 	- Tout le contraire de la vie professionnelle (à laquelle l'éducation nationale est censée préparer...).
 
-```
+---
 + Pour en savoir plus :
 	- [Communication Non Violente (CNV)](http://apprendreaeduquer.fr/972/)
 	- [Girafe ou chacal ?](http://www.mieux-apprendre.com/outils/autres-outils/article/chacal-ou-girafe)
