@@ -25,6 +25,24 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 ***
 
 ## Mercredi
+* Devinette matinale
+```javascript
+function f() {
+    var a = 1;
+
+    a = 2;
+    var b = g();
+    a = 3;
+
+    return b;
+
+    function g() {
+        return a;
+    }
+}
+
+f(); // Résultat ?
+```
 * Bonus 
 	* [Jeu de la vie](https://fr.wikipedia.org/wiki/Jeu_de_la_vie)
 * [this](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this)
