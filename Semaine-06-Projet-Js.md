@@ -50,7 +50,8 @@ f(); // Résultat ?
 	* 12h00 - 12h30 : Debriefing puis préparation de la session de révision
 
 
-* Debriefing
+## Debriefing Todo List
+
 ---
 + Travailler en équipe, c'est une vraie compétence : 
 	- savoir écouter, prendre sur soi, 
@@ -84,12 +85,13 @@ f(); // Résultat ?
 	- [Girafe ou chacal ?](http://www.mieux-apprendre.com/outils/autres-outils/article/chacal-ou-girafe)
 	- [Le langage de la girafe](http://www.krauthammer.com/chfr/articles/entrainez-vous-a-parler-le-langage-de-la-girafe-la-communication-non-violente-cnv)
 	- [Wiki CNV](https://fr.wikipedia.org/wiki/Communication_non-violente)
+
 ---
 
 
-* Révisions : 
-	* [Part 1](https://www.livecoding.tv/simplon_toulouse/videos/BMv9j-simplon-toulouse-revision-js-2016-10-12)
-	* [Part 2](https://www.livecoding.tv/simplon_toulouse/videos/EPOq3-simplon-toulouse-revision-js-2016-10-12-2)
+* Révisions  
+	* [:tv: Livecoding Part 1](https://www.livecoding.tv/simplon_toulouse/videos/BMv9j-simplon-toulouse-revision-js-2016-10-12)
+	* [:tv: Livecoding Part 2](https://www.livecoding.tv/simplon_toulouse/videos/EPOq3-simplon-toulouse-revision-js-2016-10-12-2)
 		* Checkbox : sélection :checked / :not(:checked), 
 		* Intro à SemanticUI, 
 		* Retour sur la Todo List, 
