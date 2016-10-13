@@ -51,7 +51,8 @@ f(); // Résultat ?
 
 * Debriefing
 
-```
+---
+
 + Travailler en équipe, c'est une vraie compétence : 
 	- savoir écouter, prendre sur soi, 
 	- reconnaître ses erreurs,
@@ -79,7 +80,8 @@ f(); // Résultat ?
 	- mais entretient l'individualisaation et la réussite personnelle. 
 	- Tout le contraire de la vie professionnelle (à laquelle l'éducation nationale est censée préparer...).
 
-```
+---
+
 + Pour en savoir plus :
 	- [Communication Non Violente (CNV)](http://apprendreaeduquer.fr/972/)
 	- [Girafe ou chacal ?](http://www.mieux-apprendre.com/outils/autres-outils/article/chacal-ou-girafe)
@@ -107,8 +109,9 @@ f(); // Résultat ?
 ***
 
 ## Vendredi
-- [setTimeout](https://developer.mozilla.org/fr/docs/Web/API/WindowTimers/setTimeout) & [setInterval](https://developer.mozilla.org/fr/docs/Web/API/WindowTimers/setInterval)
-- Projet Chrono
+* [setTimeout](https://developer.mozilla.org/fr/docs/Web/API/WindowTimers/setTimeout)
+* [setInterval](https://developer.mozilla.org/fr/docs/Web/API/WindowTimers/setInterval)
+* Projet Chrono
 
 ***
 
