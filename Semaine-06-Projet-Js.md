@@ -50,7 +50,7 @@ f(); // Résultat ?
 	* 12h00 - 12h30 : Debriefing puis préparation de la session de révision
 
 
-## Debriefing Todo List
+### Debriefing Todo List
 
 ---
 + Travailler en équipe, c'est une vraie compétence : 
@@ -105,7 +105,7 @@ f(); // Résultat ?
 
 ## Jeudi
 
-[Journée Zoom Numérique](https://jeparticipe-evenement.pole-emploi.fr/visiteur/accueil.evenementcomp.evenementuniquecomp:listerforums/2)
+* [Journée Zoom Numérique](https://jeparticipe-evenement.pole-emploi.fr/visiteur/accueil.evenementcomp.evenementuniquecomp:listerforums/2)
 
 ***
 
