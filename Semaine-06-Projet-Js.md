@@ -48,7 +48,9 @@ f(); // Résultat ?
 	* 10h30 - 11h00 : Test et correctifs (si le temps, dernière couche de peinture CSS)
 	* 11h00 - 12h00 : Mise en production Github Pages (puis clean)
 	* 12h00 - 12h30 : Debriefing puis préparation de la session de révision
+
 * Debriefing
+
 ```
 + Travailler en équipe, c'est une vraie compétence : 
 	- savoir écouter, prendre sur soi, 
@@ -83,6 +85,14 @@ f(); // Résultat ?
 	- [Girafe ou chacal ?](http://www.mieux-apprendre.com/outils/autres-outils/article/chacal-ou-girafe)
 	- [Le langage de la girafe](http://www.krauthammer.com/chfr/articles/entrainez-vous-a-parler-le-langage-de-la-girafe-la-communication-non-violente-cnv)
 	- [Wiki CNV](https://fr.wikipedia.org/wiki/Communication_non-violente)
+
+* Révisions : 
+		* Checkbox : sélection :checked / :not(:checked), 
+		* Intro à SemanticUI, 
+		* Retour sur la Todo List, 
+		* Délégationd d'évènements
+	* [Part 1](https://www.livecoding.tv/simplon_toulouse/videos/BMv9j-simplon-toulouse-revision-js-2016-10-12)
+	* [Part 2](https://www.livecoding.tv/simplon_toulouse/videos/EPOq3-simplon-toulouse-revision-js-2016-10-12-2)
 
 * Bonus 
 	* [Jeu de la vie](https://fr.wikipedia.org/wiki/Jeu_de_la_vie)
