@@ -113,7 +113,14 @@ f(); // Résultat ?
 * [setTimeout](https://developer.mozilla.org/fr/docs/Web/API/WindowTimers/setTimeout)
 * [setInterval](https://developer.mozilla.org/fr/docs/Web/API/WindowTimers/setInterval)
 * Projet Chrono / Countdown
-	
+	* Réaliser un chronomètre
+	* Ajouter des boutons : start / pause / stop
+	* Permettre à l'utilisateur de choisir la durée du chronomètre
+	* Soigner l'UX (clics successifs sur start, '0' sur les chiffres < 10 ...)
+	* INDENTER SON CODE
+	* Mesurer le temps que mets le chronomètre pour écouler 5 minutes. Idem pour 10 minutes.
+	* Faire en sorte que la différence entre le temps écoulé et le temps du chronomètre soit < 1s.
+
 
 ***
 
