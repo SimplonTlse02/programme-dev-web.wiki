@@ -48,12 +48,27 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 ***
 
 # Mardi
-- this / bind / apply / call
+* this / bind / apply / call
 	* [this](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this)
 	* [bind](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/bind)
 	* [apply](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/apply)
 	* [call](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/call)
 	* [Strict Mode](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Strict_mode)
+
+``` javascript
+/*
+
+- apply(ctx, [args])
+- call(ctx, args ...)
+
+*/
+
+$('b').on(eventName, this.start.bind(this));
+
+var self = this;
+
+
+```
 
 ***
 
