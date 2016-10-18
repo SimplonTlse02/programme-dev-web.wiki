@@ -15,6 +15,34 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 
 # Lundi
 - organiser son code en objet
+- Design Pattern
+
+``` javascript
+// app.js
+(function(){
+	"use strict";
+	
+	var app = {
+		prenom: null,
+		defaultSeconds: 180, // = 3 minutes
+		time: null,
+
+		init: function(){
+			app.prenom = "Simplon";
+			app.time = defaulTime;
+			app.start(app.time);
+		},
+		
+		start: function(tempsQuiPasse){
+			console.log("Et c'est le "+tempsQuiPasse);
+		}
+	};
+
+	app.init();
+})();
+
+```
+
 - continuer le Countdown
 
 ***
