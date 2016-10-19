@@ -4,7 +4,7 @@ Merci de conserver le format et de ranger correctement les liens. Les jeux éduc
 
 # Sommaire
 ## Basics
-[Web](#web) - [Linux](#linux) - [CLI](#cli) - [Git](#git) - [Html](#html) - [Css](#css) - [Php](#php) - [SQL](#sql)-  [Laravel](#laravel) - [Word Press](#word-press) - [NodeJs](#nodejs) - [NPM](#npm) - [React](#react) - [Server](#server) 
+[Web](#web) - [Linux](#linux) - [CLI](#cli) - [Git](#git) - [Html](#html) - [Css](#css) - [Php](#php) - [SQL](#sql)-  [Laravel](#laravel) - [Word Press](#word-press) - [NodeJs](#nodejs) - [NPM](#npm) - [React](#react) - [Server](#server)
 
 ## Others
 [Placeholder & Lorem](#placeholder-lorem) - [Markdown](#markdown) - [Mailing](#mailing) - [MVC](#mvc) - [Api](#api) - [Performances](#performances) - [Méthodologie](#méthodologie) - [Misc & WTF](#misc--wtf) - [Password Management](#password-management)
@@ -137,7 +137,7 @@ Merci de conserver le format et de ranger correctement les liens. Les jeux éduc
 * [Samuel L.Ipsum](http://slipsum.com/)
 * [Cheese Ipsum](http://www.cheeseipsum.co.uk/)
 
-# Markdown 
+# Markdown
 * [Cheatsheet - Github](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 * [Cheatsheet](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
 * [Cheatsheet - Assemble.io](http://assemble.io/docs/Cheatsheet-Markdown.html)
@@ -174,7 +174,7 @@ Merci de conserver le format et de ranger correctement les liens. Les jeux éduc
 * [Pixactly](http://pixact.ly/)
 * [Learn to hack, learn to protect ypourself](https://www.hacksplaining.com/exercises)
 * [In case of fire](https://github.com/louim/in-case-of-fire)
-
+* [Typing zty.pe](http://zty.pe/)
 
 # Password management
 * [Gestionnaire de mots de passe](https://fr.wikipedia.org/wiki/Gestionnaire_de_mots_de_passe)
