@@ -102,11 +102,11 @@ git status
 
 # Je merge le contenu de la branche master sur ma branche courant
 git merge master
+# Je règle les conflits s'il y en a
 
 # je pousse sur github
 git push origin codeReview
 
-# Je règle les conflits s'il y en a
 # Et je retourne sur master pour continuer à bosser
 git checkout master
 
