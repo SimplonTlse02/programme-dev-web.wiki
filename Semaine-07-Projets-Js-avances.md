@@ -83,6 +83,7 @@ var self = this;
 	* Faire en sorte que la différence entre le temps écoulé et le temps du chronomètre soit < 1s (cf objet Date)
 - Créer un nouveau projet Pomodoro avec les mêmes bases
 - Publier le tout sur GithubPages
+- [Date MDN](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/Date)
 
 ## Rappel sur les branches
 Relire [le chapitre 3 de la doc officielle](https://git-scm.com/book/fr/v2/Les-branches-avec-Git-Les-branches-en-bref)
@@ -129,8 +130,11 @@ function largestOfFour(arr) {
 
 largestOfFour([[4, 5, 1, 3], [13, 27, 18, 26], [32, 35, 37, 39], [1000, 1001, 857, 1]]);// returns : [5, 27, 38, 1001]
 
-
 ```
+- Cours vidéo sur le débug Js (gratuit qq jours seulement, sinon on y a accès.)
+	* [:tv: Chrome Developer Tools](https://egghead.io/courses/using-chrome-developer-tools-elements)
+	* [:tv: Sources Panel](https://egghead.io/courses/chrome-devtools-sources-panel)
+	* [:tv: Network Panel](https://egghead.io/courses/chrome-devtools-network-panel)
 - Révisions
 
 ***
