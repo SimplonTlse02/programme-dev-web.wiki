@@ -83,6 +83,34 @@ var self = this;
 	* Faire en sorte que la différence entre le temps écoulé et le temps du chronomètre soit < 1s (cf objet Date)
 - Créer un nouveau projet Pomodoro avec les mêmes bases
 - Publier le tout sur GithubPages
+- Rappel sur les branches
+	* Relire [le chapitre 3 de la doc officielle](https://git-scm.com/book/fr/v2/Les-branches-avec-Git-Les-branches-en-bref)
+
+``` bash
+# je vérifie sur quelle branche je suis.
+git status
+# Ici, je démarre sur master
+
+# Je créer une nouvelle branche et je vais dessus
+git checkout -b maNouvelleBranche
+
+# Si ma branche est déjà créée, je me déplace (sans l'option -b)
+git checkout maNouvelleBranche
+
+# Je vérifie que je suis bien sur maNouvelleBranche
+git status
+
+# Je merge le contenu de la branche master sur ma branche courant
+git merge master
+
+# je pousse sur github
+git push origin codeReview
+
+# Je règle les conflits s'il y en a
+# Et je retourne sur master pour continuer à bosser
+git checkout master
+
+```
 - Révisions
 
 ***
