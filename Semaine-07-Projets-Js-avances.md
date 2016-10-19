@@ -83,7 +83,8 @@ var self = this;
 	* Faire en sorte que la différence entre le temps écoulé et le temps du chronomètre soit < 1s (cf objet Date)
 - Créer un nouveau projet Pomodoro avec les mêmes bases
 - Publier le tout sur GithubPages
-- Rappel sur les branches
+
+## Rappel sur les branches
 	* Relire [le chapitre 3 de la doc officielle](https://git-scm.com/book/fr/v2/Les-branches-avec-Git-Les-branches-en-bref)
 
 ``` bash
@@ -111,7 +112,10 @@ git push origin codeReview
 git checkout master
 
 ```
-- Devinette du jour : "Return Largest Numbers in Arrays" challenge
+
+## Devinette du jour :
+#### "Return Largest Numbers in Arrays" challenge
+
 ``` javascript
 /*
 	Return an array consisting of the largest number from each provided sub-array.
@@ -131,20 +135,21 @@ largestOfFour([[4, 5, 1, 3], [13, 27, 18, 26], [32, 35, 37, 39], [1000, 1001, 85
 
 ***
 
-# Jeudi & Vendredi
+# Jeudi
 - Gestion des dépendances (NPM) /
 - [NIH syndrom](https://en.wikipedia.org/wiki/Not_invented_here) / recréer la roue
 
-***
-
 ## Mise en application
 - [moment.js](http://momentjs.com/) définir le jour de la semaine en fonction d'une date fournie par l'utilisateur,
-- [showdown](https://github.com/showdownjs/showdown) & [faker](https://github.com/marak/Faker.js/) créer un mini-moteur de blog markdown->html,
 - [showdown](https://github.com/showdownjs/showdown) markdown to html live converter
 
 [Intro rapide à markdown](http://commonmark.org/help/tutorial/)
 
+***
 
+# Vendredi
+- $.ajax
+- [showdown](https://github.com/showdownjs/showdown) & [faker](https://github.com/marak/Faker.js/) créer un mini-moteur de blog markdown->html,
 ***
 
 ## Exploration
