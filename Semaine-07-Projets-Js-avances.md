@@ -85,7 +85,7 @@ var self = this;
 - Publier le tout sur GithubPages
 
 ## Rappel sur les branches
-	* Relire [le chapitre 3 de la doc officielle](https://git-scm.com/book/fr/v2/Les-branches-avec-Git-Les-branches-en-bref)
+Relire [le chapitre 3 de la doc officielle](https://git-scm.com/book/fr/v2/Les-branches-avec-Git-Les-branches-en-bref)
 
 ``` bash
 # je vérifie sur quelle branche je suis.
