@@ -21,7 +21,7 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 // app.js
 (function(){
 	"use strict";
-	
+
 	var app = {
 		prenom: null,
 		defaultSeconds: 180, // = 3 minutes
@@ -32,7 +32,7 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 			app.time = defaulTime;
 			app.start(app.time);
 		},
-		
+
 		start: function(tempsQuiPasse){
 			console.log("Et c'est le "+tempsQuiPasse);
 		}
@@ -73,6 +73,16 @@ var self = this;
 ***
 
 # Mercredi
+- Code Review du Countdown
+	+ Si une variable contient une quantité, précisez l'untité
+		- le mieux : directement dans le temps : timeSeconds
+		- sinon en commentaires : time: null // seconds
+	+ Indentez votre code
+- Bonus du CountDown
+	* Mesurer le temps que mets le chronomètre pour écouler 5 minutes. Idem pour 10 minutes.
+	* Faire en sorte que la différence entre le temps écoulé et le temps du chronomètre soit < 1s (cf objet Date)
+- Créer un nouveau projet Pomodoro avec les mêmes bases
+- Publier le tout sur GithubPages
 - Révisions
 
 ***
@@ -83,7 +93,7 @@ var self = this;
 ***
 
 ## Mise en application
-- [moment.js](http://momentjs.com/) définir le jour de la semaine en fonction d'une date fournie par l'utilisateur, 
+- [moment.js](http://momentjs.com/) définir le jour de la semaine en fonction d'une date fournie par l'utilisateur,
 - [showdown](https://github.com/showdownjs/showdown) & [faker](https://github.com/marak/Faker.js/) créer un mini-moteur de blog markdown->html,
 - [showdown](https://github.com/showdownjs/showdown) markdown to html live converter
 
