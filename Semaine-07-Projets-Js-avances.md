@@ -115,19 +115,20 @@ git checkout master
 
 ***
 
-# Jeudi & Vendredi
+# Jeudi
 - Gestion des dépendances (NPM) / NIH syndrom / recréer la roue
 
 ***
 
 ## Mise en application
 - [moment.js](http://momentjs.com/) définir le jour de la semaine en fonction d'une date fournie par l'utilisateur,
-- [showdown](https://github.com/showdownjs/showdown) & [faker](https://github.com/marak/Faker.js/) créer un mini-moteur de blog markdown->html,
 - [showdown](https://github.com/showdownjs/showdown) markdown to html live converter
 
 [Intro rapide à markdown](http://commonmark.org/help/tutorial/)
 
-
+# Vendredi
+- $.ajax
+- [showdown](https://github.com/showdownjs/showdown) & [faker](https://github.com/marak/Faker.js/) créer un mini-moteur de blog markdown->html,
 ***
 
 ## Exploration
