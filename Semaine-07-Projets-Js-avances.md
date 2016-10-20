@@ -142,6 +142,7 @@ largestOfFour([[4, 5, 1, 3], [13, 27, 18, 26], [32, 35, 37, 39], [1000, 1001, 85
 # Jeudi
 - Gestion des dépendances (NPM) /
 - [NIH syndrom](https://en.wikipedia.org/wiki/Not_invented_here) / recréer la roue
+- Exercice [What a day](https://github.com/SimplonTlse02/what-a-day)
 
 ## Mise en application
 - [moment.js](http://momentjs.com/) définir le jour de la semaine en fonction d'une date fournie par l'utilisateur,
