@@ -136,11 +136,93 @@ largestOfFour([[4, 5, 1, 3], [13, 27, 18, 26], [32, 35, 37, 39], [1000, 1001, 85
 	* [:tv: Sources Panel](https://egghead.io/courses/chrome-devtools-sources-panel)
 	* [:tv: Network Panel](https://egghead.io/courses/chrome-devtools-network-panel)
 - Révisions
-
+#FF0012
 ***
 
 # Jeudi
-- Gestion des dépendances (NPM) /
+## Les couleurs en CSS
+* [Doc MDN](https://developer.mozilla.org/fr/docs/Web/CSS/Type_color)
+* [Quack Kit](http://www.quackit.com/css/css_color_codes.cfm)
+	* plusieurs moyens pour les couleurs : 
+		* keyword : 'red', 'skyblue', ...
+		* notation héxadécimal : #12QF03
+		* rgb()
+		* hsl()
+		* rgba()
+		* hsla()
+``` css
+.ma-div {
+	/* Les lignes suivantes sont équivalentes */
+
+	color : green; /* keyword */
+
+	color : #00FF00; /* hexadécimal */
+	color : #0F0; /* hexadécimal bis */
+	
+	color : rgb(0, 255, 0); 
+	
+	color : rgb(0%, 100%, 0%);/* pas trop utilisé */
+	
+	color : hsl(120, 100%, 50%);
+
+	color : rgba(0, 255, 0, 1);
+	
+	color : hsla(120, 100%, 50%, 1);
+}
+```
+
+## Gestion des dépendances (NPM)
+
+``` bash
+# NE JAMAIS AJOUTER nodes_modules A GIT
+# JAMAIS
+# JAMAIS
+
+# ===== Cas 1 =====
+# création d'un projet
+touch index.html app.js
+
+# Initialisation du repo git
+git init
+git add index.html app.js
+
+# Initialisation de npm et génération du fichier package.json
+npm init
+git add package.json
+
+# puis vous codez ...
+# ...
+# et vous ajoutez une (ou plusieurs) dépendance(s)
+npm install --save jquery moment
+
+# Le fichier package.json est mis à jour
+# node_modules/ apparaît comme 'untracked' par git. On le rajoute au fichier .gitignore
+echo "node_modules/" >> .gitignore
+
+git add .gitignore
+
+# ...
+```
+
+``` bash
+# ===== Cas 2 =====
+# Récupération d'un projet existant
+
+git clone git@github.com/MonSuperPseudo/MonBeauProjet/.git
+
+# A priori, le code contient déjà : 
+# - package.json
+# Il ne reste donc qu'à installer les dépendances
+
+npm install
+
+# Si ce n'est pas déjà fait, ajouter 'node_modules/' à .gitignore
+echo "node_modules/" >> .gitignore
+
+# ...
+
+```
+
 - [NIH syndrom](https://en.wikipedia.org/wiki/Not_invented_here) / recréer la roue
 - Exercice [What a day](https://github.com/SimplonTlse02/what-a-day)
 
