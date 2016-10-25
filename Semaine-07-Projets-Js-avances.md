@@ -136,7 +136,8 @@ largestOfFour([[4, 5, 1, 3], [13, 27, 18, 26], [32, 35, 37, 39], [1000, 1001, 85
 	* [:tv: Sources Panel](https://egghead.io/courses/chrome-devtools-sources-panel)
 	* [:tv: Network Panel](https://egghead.io/courses/chrome-devtools-network-panel)
 - Révisions
-#FF0012
+	* [:tv: Part 1](https://www.livecoding.tv/simplon_toulouse/videos/MqEqV-simplon-toulouse-revision-js-2016-10-19)
+	* [:tv: Part 2](https://www.livecoding.tv/simplon_toulouse/videos/Nr0YM-simplon-toulouse-revision-js-2016-10-19-2)
 ***
 
 # Jeudi
