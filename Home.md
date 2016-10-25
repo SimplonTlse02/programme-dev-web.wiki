@@ -8,6 +8,7 @@ Welcome to the programme-dev-web wiki!
 * [Semaine 05](https://github.com/SimplonTlse02/programme-dev-web/wiki/Semaine-05-JS-avance)
 * [Semaine 06](https://github.com/SimplonTlse02/programme-dev-web/wiki/Semaine-06-Projet-Js)
 * [Semaine 07](https://github.com/SimplonTlse02/programme-dev-web/wiki/Semaine-07-Projets-Js-avances)
+* [Semaine 08](https://github.com/SimplonTlse02/programme-dev-web/wiki/Semaine-08-NodeJs)
 
 *** 
 
