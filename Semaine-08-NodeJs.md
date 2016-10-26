@@ -29,9 +29,12 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 ***
 
 ## Mercredi
-* 
-* 
-* 
+* On continue le blog
+* Révisions :
+	* Moment.js
+	* Ajax
+	* [:tv: Part 1](https://www.livecoding.tv/simplon_toulouse/videos/8jmKW-simplon-toulouse-revision-js-2016-10-26)
+	* [:tv: Part 2](https://www.livecoding.tv/simplon_toulouse/videos/VYm5z-simplon-toulouse-revision-js-2016-10-26-2) 
 
 ***
 
