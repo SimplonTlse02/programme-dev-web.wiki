@@ -39,16 +39,19 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 ***
 
 ## Jeudi
-* 
-* 
-* 
+* Suite des projets persos
+* Projet : faker as API
+* [Projet : fake user profile powered by express & faker](https://github.com/SimplonTlse02/fake-profile)
 
 ***
 
 ## Vendredi
-* 
-* 
-* 
+* [Debrief Friday](https://github.com/SimplonTlse02/debrief-friday) 
+* [:tv: Part 1](https://www.livecoding.tv/simplon_toulouse/videos/qyOG7-simplon-toulouse-debrief-friday-2016-10-28) 
+* [:tv: Part 2](https://www.livecoding.tv/simplon_toulouse/videos/LDmzL-simplon-toulouse-debrief-friday-2016-10-28-2)
+* [:tv: Part 3](https://www.livecoding.tv/simplon_toulouse/videos/EPm5r-simplon-toulouse-debrief-friday-2016-10-28-3)
+* [:tv: Part 4](https://www.livecoding.tv/simplon_toulouse/videos/OrmKY-simplon-toulouse-debrief-friday-2016-10-28-4)
+* [:tv: Part 5](https://www.livecoding.tv/simplon_toulouse/videos/evQY9-simplon-toulouse-debrief-friday-2016-10-28-5)
 
 ***
 
