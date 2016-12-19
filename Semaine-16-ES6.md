@@ -2,9 +2,6 @@
 
 ## Objectifs
 * ES6
-* 
-* 
-* 
 
 ## Introduction
 Une petite vidéo / chanson pour se mettre en jambe ?
