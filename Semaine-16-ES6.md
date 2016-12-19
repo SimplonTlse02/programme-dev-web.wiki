@@ -18,27 +18,21 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 		[1,2,3].map(n => n + 1);
 		```
 		* puis transpiler ce code avec babel. Observer.
-	* [Manipuler ES6](https://github.com/SimplonTlse02/programme-dev-web/tree/master/2016-12-19_semaine-16/hello-xmas)
+	* [Manipuler ES6 - hello Xmas](https://github.com/SimplonTlse02/programme-dev-web/tree/master/2016-12-19_semaine-16/hello-xmas)
 
 ***
 
 ## Mardi
-* 
-* 
 * 
 
 ***
 
 ## Mercredi
 * 
-* 
-* 
 
 ***
 
 ## Jeudi
-* 
-* 
 * 
 
 ***
@@ -48,3 +42,5 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 
 ## Exploration
 Des liens ou des sujets à explorer
+* [:tv: e-penser - Logique et raisonnement](https://www.youtube.com/watch?v=_yEHa6dIKgg)
+* [:tv: e-penser numérique - Degré 0 de l'informatique - 01](https://www.youtube.com/watch?v=lZQqr6Lwjhg)
