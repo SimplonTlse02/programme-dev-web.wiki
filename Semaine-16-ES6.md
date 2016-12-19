@@ -11,7 +11,7 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 ## Lundi
 * ES6 - 101
 	* [Présentation](./assets/2016-12-19_es6_v02.pdf)
-	* Mise en jambe
+	* [Mise en jambe](https://github.com/SimplonTlse02/programme-dev-web/tree/master/2016-12-19_semaine-16/babel-cli)
 		* installer babel
 		* créer un fichier begin.es6.js avec
 		```
@@ -42,5 +42,6 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 
 ## Exploration
 Des liens ou des sujets à explorer
-* [:tv: e-penser - Logique et raisonnement](https://www.youtube.com/watch?v=_yEHa6dIKgg)
+* [:tv: e-penser - Logique et raisonnement - 01
+[1,2,3].map(n => n + 1);](https://www.youtube.com/watch?v=_yEHa6dIKgg)
 * [:tv: e-penser numérique - Degré 0 de l'informatique - 01](https://www.youtube.com/watch?v=lZQqr6Lwjhg)
