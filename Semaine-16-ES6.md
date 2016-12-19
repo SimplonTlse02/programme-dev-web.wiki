@@ -5,6 +5,8 @@
 
 ## Introduction
 Une petite vidéo / chanson pour se mettre en jambe ?
+* [MobKiss – Les neiges de l'himalaya (Dorothée Cover) ](https://www.youtube.com/watch?v=LEFXu81tgu0)
+* [Jain - Makeba](https://www.youtube.com/watch?v=59Q_lhgGANc)
 
 ***
 
