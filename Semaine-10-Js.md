@@ -5,6 +5,9 @@
 
 ## Introduction
 Une petite vidéo / chanson pour se mettre en jambe ?
+* [Amir - On dirait](https://www.youtube.com/watch?v=MBFQ0NK-xF8)
+* [Julien Doré - Le lac](https://www.youtube.com/watch?v=9UXSWGsjAUQ)
+* [Jul - Tchikita](https://www.youtube.com/watch?v=qmtWgkxMlRw)
 
 ***
 
