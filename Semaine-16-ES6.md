@@ -18,7 +18,7 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 		[1,2,3].map(n => n + 1);
 		```
 		* puis transpiler ce code avec babel. Observer.
-	* [Manipuler ES6](https://gist.github.com/MaximePawlakFr/03ff8648f2a4eb3eee11705fe464811d)
+	* [Manipuler ES6](https://github.com/SimplonTlse02/programme-dev-web/tree/master/2016-12-19_semaine-16/hello-xmas)
 
 ***
 
