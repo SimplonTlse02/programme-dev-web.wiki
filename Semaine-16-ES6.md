@@ -10,7 +10,7 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 
 ## Lundi
 * ES6 - 101
-	* [Présentation](../assets/2016-12-19_es6_v02.pdf)
+	* [Présentation](./assets/2016-12-19_es6_v02.pdf)
 	* Mise en jambe
 		* installer babel
 		* créer un fichier begin.es6.js avec
