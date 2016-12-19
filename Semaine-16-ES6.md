@@ -42,6 +42,5 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 
 ## Exploration
 Des liens ou des sujets à explorer
-* [:tv: e-penser - Logique et raisonnement - 01
-[1,2,3].map(n => n + 1);](https://www.youtube.com/watch?v=_yEHa6dIKgg)
+* [:tv: e-penser - Logique et raisonnement - 01](https://www.youtube.com/watch?v=_yEHa6dIKgg)
 * [:tv: e-penser numérique - Degré 0 de l'informatique - 01](https://www.youtube.com/watch?v=lZQqr6Lwjhg)
