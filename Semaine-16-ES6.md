@@ -25,7 +25,11 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 ***
 
 ## Mardi
-* 
+* [Brunch](http://brunch.io/)
+	* installer et l'utiliser avec un projet ES6
+* Projet WAS - Where Are Simploniens ?
+	* Carte interactive des simploniens, au niveau national
+	
 
 ***
 
