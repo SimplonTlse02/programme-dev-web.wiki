@@ -35,12 +35,13 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 ***
 
 ## Mercredi
-* 
+* Suite
+* Restitution des projets
 
 ***
 
 ## Jeudi
-* 
+* Atelier "Apprendre et se former en tant qu'adulte"
 
 ***
 
