@@ -1,7 +1,7 @@
 # Semaine 16 - ES6
 
 ## Objectifs
-* ES6
+* Comprendre et prendre en main ES6
 
 ## Introduction
 Une petite vidéo / chanson pour se mettre en jambe ?
