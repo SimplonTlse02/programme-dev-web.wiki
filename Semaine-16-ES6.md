@@ -2,6 +2,7 @@
 
 ## Objectifs
 * Comprendre et prendre en main ES6
+* Restituer les projets pédagogiques
 
 ## Introduction
 Une petite vidéo / chanson pour se mettre en jambe ?
