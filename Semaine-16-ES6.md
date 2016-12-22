@@ -47,7 +47,7 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 	* https://medium.com/the-mission/8-things-every-person-should-do-before-8-a-m-cc0233e15c8d#.tc4iby9ae
 	* http://observer.com/2016/03/12-powerful-habits-i-have-stolen-from-ultra-successful-people
 	* http://www.bakadesuyo.com/2016/10/how-to-resist-distraction
-* Podcast anglais qU8mysLn3oz9X4fe
+* Podcast anglais 
  	* http://www.newsinlevels.com
 	* http://www.bbc.co.uk/podcasts
 	* http://www.bbc.co.uk/podcasts/genre/learning
