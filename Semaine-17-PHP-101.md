@@ -32,7 +32,7 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 ***
 
 ## Jeudi
-* PHP 101
+* [PHP 101](https://github.com/SimplonTlse02/prez/blob/master/2017-01-05_php101.pdf)
 * 
 * 
 
