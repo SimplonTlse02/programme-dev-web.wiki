@@ -26,8 +26,8 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 
 ## Mercredi
 * Révisions personnelles
-* Retour sur le modèle client-serveur
-* Retour sur ExpressJs
+* [Retour sur le modèle client-serveur](https://github.com/SimplonTlse02/prez/blob/master/2017-01-04_prez_modele_client_serveur.pdf)
+* [Retour sur ExpressJs](https://github.com/SimplonTlse02/prez/blob/master/2017-01-04_prez_expressjs.pdf)
 
 ***
 
