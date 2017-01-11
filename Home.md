@@ -16,6 +16,7 @@ Welcome to the programme-dev-web wiki!
 * Semaine 15 - Projet & CV
 * [Semaine 16](https://github.com/SimplonTlse02/programme-dev-web/wiki/Semaine-16-ES6)
 * [Semaine 17](https://github.com/SimplonTlse02/programme-dev-web/wiki/Semaine-17-PHP-101)
+* [Semaine 18](https://github.com/SimplonTlse02/programme-dev-web/wiki/Semaine-18-PHP-102)
 
 *** 
 

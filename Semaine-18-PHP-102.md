@@ -1,0 +1,61 @@
+# Semaine 18 - PHP 102
+
+## Objectifs
+* Connaître et maîtriser les bases de php
+
+
+
+## Introduction
+Une petite vidéo / chanson pour se mettre en jambe ?
+
+---
+
+## Lundi 
+* [Php Exercices](https://github.com/SimplonTlse02/php-exercise)
+* Rappels
+	* foreeach
+	* array_push
+	* echo
+``` php
+<?php
+	$t  = "Mon super titre";
+?>
+
+// Cette ligne ...
+<h1><?php echo $t; ?></h1>
+
+// est équivalent à 
+<h1><?= $t ?></h1>
+
+```
+---
+
+## Mardi
+* https://github.com/SimplonTlse02/php-siteperso
+
+***
+
+## Mercredi
+* Révisions personnelles
+* Carbon
+
+***
+
+## Jeudi
+* Présentation sur le parcours référent numérique
+* Introduction à TypeScript par Jean
+* 
+* 
+
+***
+
+## Vendredi
+* 
+* 
+* 
+
+***
+
+## Exploration
+Des liens ou des sujets à explorer
+* 
