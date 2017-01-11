@@ -24,7 +24,7 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 // Cette ligne ...
 <h1><?php echo $t; ?></h1>
 
-// est équivalent à 
+// est équivalente à 
 <h1><?= $t ?></h1>
 
 ```
@@ -37,21 +37,22 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 
 ## Mercredi
 * Révisions personnelles
+* [Php Crunching](https://github.com/SimplonTlse02/php-crunching)
 * Carbon
+* [Les cookies - MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies)
+* [Specification des cookies](http://www.faqs.org/rfcs/rfc6265.html)
+* [:tv: Degré 0 de l'informatique - e-penser](https://www.youtube.com/watch?v=lZQqr6Lwjhg)
+
 
 ***
 
 ## Jeudi
 * Présentation sur le parcours référent numérique
 * Introduction à TypeScript par Jean
-* 
-* 
 
 ***
 
 ## Vendredi
-* 
-* 
 * 
 
 ***
