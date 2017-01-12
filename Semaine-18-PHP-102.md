@@ -31,7 +31,7 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 ---
 
 ## Mardi
-* https://github.com/SimplonTlse02/php-siteperso
+* [Php-siteperso](https://github.com/SimplonTlse02/php-siteperso)
 
 ***
 
@@ -48,6 +48,8 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 
 ## Jeudi
 * Présentation sur le parcours référent numérique
+* [Php-composing](https://github.com/SimplonTlse02/php-composing)
+* [Php-templating](https://github.com/SimplonTlse02/php-templating)
 * Introduction à TypeScript par Jean
 
 ***
