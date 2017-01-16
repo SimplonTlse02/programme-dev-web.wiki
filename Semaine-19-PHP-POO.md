@@ -1,13 +1,14 @@
 # Semaine 19 - PHP-POO
 
 ## Objectifs
-* Comprendre les basiques de la programmation Orienté Objet
-* Ecrire sa première classe n Php
-* 
-* 
+* Comprendre les basiques de la Programmation Orienté Objet
+* Ecrire sa première classe en Php
+* Découvrir le framework Php Laravel
+* Comprendre ce qu'est le modèle MVC
 
 ## Introduction
 Une petite vidéo / chanson pour se mettre en jambe ?
+* [LP - Lost On You](https://www.youtube.com/watch?v=hn3wJ1_1Zsg)
 
 ***
 
@@ -23,7 +24,7 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 ## Mardi
 * 
 * 
-* 
+* Découverte de Laravel - Alexande Mouillard - Ubixr
 
 ***
 
@@ -37,12 +38,12 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 ## Jeudi
 * 
 * 
-* 
+* Atelier Agilité - Eric
 
 ***
 
 ## Vendredi
-* 
+* Atelier Agilité - Eric
 * 
 * 
 
