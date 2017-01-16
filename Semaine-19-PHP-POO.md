@@ -19,11 +19,17 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 * [Exercice d'application : strUtils](https://github.com/SimplonTlse02/php-strutils)
 * [Gist d'introduction](https://gist.github.com/MaximePawlakFr/0370f06181f4676f8aa990b8ac5d91f5)
 
+
 ***
 
 ## Mardi
 * 
-* 
+* Pré-requis Laravel
+	* [Installer Composer](https://getcomposer.org/)
+	* Installer SQLite
+	``` bash
+	sudo apt-get install sqlite3 libsqlite3-dev
+	```
 * Découverte de Laravel - Alexande Mouillard - Ubixr
 
 ***
