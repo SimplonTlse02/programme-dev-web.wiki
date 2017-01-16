@@ -50,7 +50,9 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 * Présentation sur le parcours référent numérique
 * [Php-composing](https://github.com/SimplonTlse02/php-composing)
 * [Php-templating](https://github.com/SimplonTlse02/php-templating)
-* Introduction à TypeScript par Jean
+* Introduction à TypeScript par Jean Martineau-Figuette
+	* [Présentation](https://euzebe.github.io/talks/typescript@simplon)
+	* [TS starter](https://github.com/euZebe/typescript-webpack-starter)
 
 ***
 
