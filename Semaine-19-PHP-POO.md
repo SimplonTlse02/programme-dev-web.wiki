@@ -31,6 +31,8 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 	sudo apt-get install sqlite3 libsqlite3-dev
 	```
 * Découverte de Laravel - Alexande Mouillard - Ubixr
+	* [Slides](http://slides.com/alexandremouillard/laravel#/)
+	* [Exercice](https://github.com/amouillard/twotter)
 
 ***
 
