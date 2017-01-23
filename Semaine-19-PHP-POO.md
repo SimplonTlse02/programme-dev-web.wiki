@@ -49,8 +49,8 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 * Suite de l'exerice RPGMGCHG
 * Atelier Agilité - Eric
 
-``` markdown
-Sensibilisation à l’agilité : https://docs.google.com/presentation/d/1BJrl7TvnTNeuhStt1MNbR3Me4cdY7D2isLCI-R_L6Ho/pub
+### Sensibilisation à l’agilité 
+[Slides intro](https://docs.google.com/presentation/d/1BJrl7TvnTNeuhStt1MNbR3Me4cdY7D2isLCI-R_L6Ho/pub)
 
 Atelier Agile Smells et le résultat de mes 2 ateliers en conférence :
 
@@ -65,7 +65,7 @@ Tests & TDD par la pratique : https://docs.google.com/presentation/d/1nVD5DP8Mf1
 Personal Kanban depuis les tranchées (support Meetup Trello France) sur Slideshare : http://fr.slideshare.net/ericsiber/personal-kanban-depuis-les-tranches-avec-trello-meetup-trello-france
 
 En trouver davantage … https://eric.siber.fr/
-```
+
 
 ***
 
