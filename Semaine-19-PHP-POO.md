@@ -38,7 +38,7 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 ***
 
 ## Mercredi
-* [Exercice RPGMGCHG]
+* [Exercice RPGMGCHG](https://github.com/SimplonTlse02/php-rpgmgch)
 	* POO
 	* Héritage
 	* MVC
