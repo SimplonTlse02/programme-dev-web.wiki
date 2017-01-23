@@ -49,8 +49,8 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 * Suite de l'exerice RPGMGCHG
 * Atelier Agilité - Eric
 
-### Sensibilisation à l’agilité 
-[Slides intro](https://docs.google.com/presentation/d/1BJrl7TvnTNeuhStt1MNbR3Me4cdY7D2isLCI-R_L6Ho/pub)
+### Sensibilisation à l’agilité  - Eric Siber :heart:
+https://docs.google.com/presentation/d/1BJrl7TvnTNeuhStt1MNbR3Me4cdY7D2isLCI-R_L6Ho/pub
 
 Atelier Agile Smells et le résultat de mes 2 ateliers en conférence :
 
