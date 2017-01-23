@@ -37,23 +37,22 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 ***
 
 ## Mercredi
-* 
-* 
-* 
+* [Exercice RPGMGCHG]
+	* POO
+	* Héritage
+	* MVC
 
 ***
 
 ## Jeudi
-* 
-* 
+* Suite de l'exerice RPGMGCHG
 * Atelier Agilité - Eric
 
 ***
 
 ## Vendredi
 * Atelier Agilité - Eric
-* 
-* 
+* Bilan de la POO
 
 ***
 
