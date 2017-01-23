@@ -5,6 +5,7 @@
 * Ecrire sa première classe en Php
 * Découvrir le framework Php Laravel
 * Comprendre ce qu'est le modèle MVC
+* Découvrir l'agilité et la philosophie derrière
 
 ## Introduction
 Une petite vidéo / chanson pour se mettre en jambe ?
@@ -47,6 +48,24 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 ## Jeudi
 * Suite de l'exerice RPGMGCHG
 * Atelier Agilité - Eric
+
+``` markdown
+Sensibilisation à l’agilité : https://docs.google.com/presentation/d/1BJrl7TvnTNeuhStt1MNbR3Me4cdY7D2isLCI-R_L6Ho/pub
+
+Atelier Agile Smells et le résultat de mes 2 ateliers en conférence :
+
+- https://github.com/ericsiber/agile-smells
+- https://github.com/ericsiber/agile-smells/wiki/Scrum-Day-2013
+- https://github.com/ericsiber/agile-smells/wiki/Agile-Tour-Toulouse-2013 
+
+Relecture de code (support Agile Laval) sur Slideshare : http://fr.slideshare.net/ericsiber/agile-laval-2016-la-relecture-de-code-avant-tout-des-pratiques
+
+Tests & TDD par la pratique : https://docs.google.com/presentation/d/1nVD5DP8Mf1GX_1L1_Ww1RhwkOBRHpb-WNDlPKy5n4kk/pub
+
+Personal Kanban depuis les tranchées (support Meetup Trello France) sur Slideshare : http://fr.slideshare.net/ericsiber/personal-kanban-depuis-les-tranches-avec-trello-meetup-trello-france
+
+En trouver davantage … https://eric.siber.fr/
+```
 
 ***
 
