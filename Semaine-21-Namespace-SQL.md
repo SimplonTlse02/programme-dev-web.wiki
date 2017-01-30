@@ -20,7 +20,8 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 
 ## Mardi
 * SQL 101
-* 
+  * [Slides](https://github.com/SimplonTlse02/prez/blob/master/2017-01_sql-101.pdf) 
+  * [Télécharger les slides](https://github.com/SimplonTlse02/prez/raw/master/2017-01_sql-101.pdf)
 
 ***
 
