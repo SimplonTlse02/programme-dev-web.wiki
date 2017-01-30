@@ -17,30 +17,25 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 ***
 
 ## Mardi
-* 
-* 
-* 
+* Suite de l'exercice 
 
 ***
 
 ## Mercredi
 * MasterClass - Pierre Martin
   * Refactoring
-  * Tests unitaires
-
+  * Tests unitaires en Js avec Jest
+  * [:tv: Live Youtube](https://www.youtube.com/watch?v=l8dQr28Y6BU)
 ***
 
 ## Jeudi
-* 
-* 
-* 
+* Pitch Projet Pédagogique - Face Grand Toulouse
+* Tests unitaires en Php avec [Php Unit](https://phpunit.de/)
 
 ***
 
 ## Vendredi
-* 
-* 
-* 
+* Réimplémentation du Kata Mars Rover en Php
 
 ***
 

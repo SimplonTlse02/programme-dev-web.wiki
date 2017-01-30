@@ -19,6 +19,7 @@ Welcome to the programme-dev-web wiki!
 * [Semaine 18](https://github.com/SimplonTlse02/programme-dev-web/wiki/Semaine-18-PHP-102)
 * [Semaine 19](https://github.com/SimplonTlse02/programme-dev-web/wiki/Semaine-19-PHP-POO)
 * [Semaine 20](https://github.com/SimplonTlse02/programme-dev-web/wiki/Semaine-20-PHP)
+* [Semaine 21](https://github.com/SimplonTlse02/programme-dev-web/wiki/Semaine-21-Namespace-SQL)
 
 *** 
 
