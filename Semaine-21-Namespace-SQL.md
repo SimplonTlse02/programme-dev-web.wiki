@@ -22,6 +22,10 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 * SQL 101
   * [Slides](https://github.com/SimplonTlse02/prez/blob/master/2017-01_sql-101.pdf) 
   * [Télécharger les slides](https://github.com/SimplonTlse02/prez/raw/master/2017-01_sql-101.pdf)
+  * [Repo sql-101](https://github.com/SimplonTlse02/sql-101)
+  * [Lire des données en Php](https://openclassrooms.com/courses/concevez-votre-site-web-avec-php-et-mysql/lire-des-donnees-2)
+  * [Idiorm configuration](https://idiorm.readthedocs.io/en/latest/configuration.html)
+  * [Querying with Idiorm](https://idiorm.readthedocs.io/en/latest/querying.html)
 
 ***
 
