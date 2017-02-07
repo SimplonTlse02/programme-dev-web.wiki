@@ -31,6 +31,7 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 
 ## Mercredi
 * Révisions
+* [Exercice](https://gist.github.com/MaximePawlakFr/dced4fe6ed19ed431cd5320992b8e6ab)
 
 ***
 
