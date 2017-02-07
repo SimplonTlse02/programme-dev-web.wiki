@@ -36,6 +36,7 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 ***
 
 ## Jeudi
+* PHP POO - propriétés et méthodes statiques
 * Pitch Projet Pédagogique - Gembaware
 * Mini CRM
 
