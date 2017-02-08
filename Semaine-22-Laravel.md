@@ -25,9 +25,7 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 ***
 
 ## Mercredi
-* 
-* 
-* 
+* [:tv: Laravel Stock/Produits](https://www.liveedu.tv/simplon_toulouse/videos/DVaY6-simplon-toulouse-laravel-stock-3)
 
 ***
 
