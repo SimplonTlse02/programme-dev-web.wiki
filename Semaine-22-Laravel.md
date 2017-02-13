@@ -18,28 +18,23 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 ***
 
 ## Mardi
-* 
-* 
-* 
+* Suite de l'exercice
 
 ***
 
 ## Mercredi
+* Suite de l'exercice
 * [:tv: Laravel Stock/Produits](https://www.liveedu.tv/simplon_toulouse/videos/DVaY6-simplon-toulouse-laravel-stock-3)
 
 ***
 
 ## Jeudi
-* Pitchathon by V. Godinho
-* 
-* 
+* Pitchathon by V. Godinho 
 
 ***
 
 ## Vendredi
-* 
-* 
-* 
+* [Le chiffrement de Caesar](https://github.com/elgamine-dev/laravel-caesars-cipher)
 
 ***
 
