@@ -30,6 +30,8 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 
 ## Jeudi
 * Pitchathon by V. Godinho 
+* [Recapitulatif](https://docs.google.com/document/d/1Ldp0lA4pU2Uepwphe9cQ-1eGRYeZBbdtHlRJdkVgBLg/edit)
+* [Pitch](https://docs.google.com/document/d/13HMzqAm9GxWC_Q8M9Da8mEmQ2L53niA7l_2bNK7P_GY/edit)
 
 ***
 
