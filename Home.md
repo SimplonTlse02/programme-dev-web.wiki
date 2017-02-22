@@ -22,6 +22,7 @@ Welcome to the programme-dev-web wiki!
 * [Semaine 21](https://github.com/SimplonTlse02/programme-dev-web/wiki/Semaine-21-Namespace-SQL)
 * [Semaine 22](https://github.com/SimplonTlse02/programme-dev-web/wiki/Semaine-22-Laravel)
 * [Semaine 23](https://github.com/SimplonTlse02/programme-dev-web/wiki/Semaine-23-Php-201)
+* [Semaine 24](https://github.com/SimplonTlse02/programme-dev-web/wiki/Semaine-24-Mini-Projets)
 
 *** 
 
