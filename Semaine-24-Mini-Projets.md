@@ -32,7 +32,11 @@ Une petite vidéo / chanson pour se mettre en jambe ?
 
 ## Jeudi
 * Intervention Floriane
+  * [Slides](https://docs.google.com/presentation/d/1P_IKHm29jmo_CMzXLFLN70pW8mMPk0RqI9L2NOvTQ3w/edit#slide=id.gc6f90357f_0_0)
+  * [Exercices](https://gist.github.com/milkae/54065c797747283621ec3a4275face93)
+  * [Kata](https://www.codewars.com/kata/search/javascript?q=&r%5B%5D=-7&tags=Functional+Programming&beta=false&order_by=rank_id+asc)
 * Suite Atelier Majic
+* Pitch Projet Pédagogique - InteSens
 
 ***
 
