@@ -23,6 +23,12 @@ Welcome to the programme-dev-web wiki!
 * [Semaine 22](https://github.com/SimplonTlse02/programme-dev-web/wiki/Semaine-22-Laravel)
 * [Semaine 23](https://github.com/SimplonTlse02/programme-dev-web/wiki/Semaine-23-Php-201)
 * [Semaine 24](https://github.com/SimplonTlse02/programme-dev-web/wiki/Semaine-24-Mini-Projets)
+* Semaine 25 - Projet
+* Semaine 26 - Projet
+* [Semaine 27](https://github.com/SimplonTlse02/programme-dev-web/wiki/Semaine-27-Exploration)
+* Semaine 28 - Hackathon
+* Semaine 29 - Préparation de la certification
+* Semaine 30 - Préparation de la certification
 
 *** 
 
